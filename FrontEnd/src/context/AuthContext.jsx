@@ -1,6 +1,6 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
 
-const AuthContext = createContext();
+const AuthContext = createContext(null);
 
 export const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(() => {
@@ -95,4 +95,23 @@ export const AuthProvider = ({ children }) => {
   );
 };
 
-export const useAuth = () => useContext(AuthContext);
+export const useAuth = () => {
+  const context = useContext(AuthContext);
+  if (!context) {
+    return {
+      user: null,
+      isLoggedIn: false,
+      authModalOpen: false,
+      authModalView: 'login',
+      setAuthModalView: () => {},
+      openAuthModal: () => {},
+      closeAuthModal: () => {},
+      login: () => {},
+      register: () => {},
+      logout: () => {},
+      resetPassword: () => {},
+      authNotification: null
+    };
+  }
+  return context;
+};

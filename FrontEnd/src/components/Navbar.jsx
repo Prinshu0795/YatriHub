@@ -20,9 +20,9 @@ import {
 import { TbCompass } from 'react-icons/tb';
 
 export const Navbar = () => {
-  const { isDark, toggleTheme } = useTheme();
-  const { wishlist } = useWishlist();
-  const { user, isLoggedIn, openAuthModal, logout } = useAuth();
+  const { isDark = false, toggleTheme = () => {} } = useTheme() || {};
+  const { wishlist = [] } = useWishlist() || {};
+  const { user = null, isLoggedIn = false, openAuthModal = () => {}, logout = () => {} } = useAuth() || {};
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [userDropdownOpen, setUserDropdownOpen] = useState(false);
   const location = useLocation();
@@ -116,7 +116,7 @@ export const Navbar = () => {
                   onClick={() => setUserDropdownOpen(!userDropdownOpen)}
                   className="flex items-center gap-2.5 p-1.5 pr-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow transition"
                 >
-                  <img src={user.avatar} alt={user.name} className="w-8 h-8 rounded-xl object-cover" />
+                  <img src={user.avatar || "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=120&q=80"} alt={user.name} className="w-8 h-8 rounded-xl object-cover" />
                   <span className="text-xs font-bold text-slate-900 dark:text-white max-w-[100px] truncate">
                     {user.name}
                   </span>
