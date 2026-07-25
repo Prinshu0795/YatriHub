@@ -31,18 +31,18 @@ export const Navbar = () => {
   const [moreDropdownOpen, setMoreDropdownOpen] = useState(false);
   const location = useLocation();
 
-  // Primary spacious links for top navbar
+  // Ultra-clean 4 core top navbar links for max breathing room
   const primaryLinks = [
     { name: 'Home', path: '/' },
     { name: 'Destinations', path: '/destinations' },
     { name: 'AI Planner', path: '/ai-planner', icon: <HiOutlineSparkles className="text-amber-500 animate-pulse" /> },
     { name: 'Fair Fares', path: '/fare-checker', icon: <HiOutlineCalculator className="text-emerald-500" /> },
-    { name: 'Temple Guide', path: '/temple-guide', icon: <TbBuildingChurch className="text-amber-500" /> },
-    { name: 'Safety SOS', path: '/emergency', icon: <HiOutlineExclamationTriangle className="text-rose-500" /> },
   ];
 
-  // Secondary tools inside sleek "Explore More" dropdown
+  // Secondary tools inside sleek "More Tools" dropdown
   const secondaryLinks = [
+    { name: 'Temple Guide & Timings', path: '/temple-guide', icon: <TbBuildingChurch className="text-amber-500" /> },
+    { name: 'Emergency SOS & Safety', path: '/emergency', icon: <HiOutlineExclamationTriangle className="text-rose-500" /> },
     { name: 'Smart Route Maps', path: '/route-planner', icon: <HiOutlineMap className="text-blue-500" /> },
     { name: 'Food & Pure Veg', path: '/food', icon: <HiOutlineBuildingStorefront className="text-emerald-500" /> },
     { name: 'Hotels & Stays', path: '/hotels', icon: <HiOutlineBuildingLibrary className="text-purple-500" /> },
@@ -59,11 +59,11 @@ export const Navbar = () => {
 
   return (
     <header className="sticky top-0 z-50 w-full glass-panel border-b border-slate-200/50 dark:border-slate-800/50 transition-all duration-300">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-20">
+      <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+        <div className="flex items-center justify-between h-22">
           
           {/* Logo & Tagline */}
-          <Link to="/" className="flex items-center gap-3 group">
+          <Link to="/" className="flex items-center gap-3.5 group">
             <div className="w-11 h-11 rounded-2xl bg-gradient-to-tr from-blue-600 via-teal-500 to-amber-500 flex items-center justify-center text-white shadow-lg shadow-blue-500/25 group-hover:scale-105 transition-transform duration-300">
               <TbCompass className="w-7 h-7 animate-spin-slow" />
             </div>
@@ -77,15 +77,15 @@ export const Navbar = () => {
             </div>
           </Link>
 
-          {/* Spacious Desktop Navigation (6 Core Links + 1 Dropdown) */}
-          <nav className="hidden lg:flex items-center gap-2 xl:gap-3">
+          {/* Ultra-Spacious Desktop Navigation (4 Core Links + 1 Dropdown) */}
+          <nav className="hidden lg:flex items-center gap-6 xl:gap-8">
             {primaryLinks.map((link) => (
               <Link
                 key={link.path}
                 to={link.path}
-                className={`px-3.5 py-2 rounded-2xl text-xs xl:text-sm font-semibold transition-all duration-200 flex items-center gap-1.5 ${
+                className={`px-4 py-2.5 rounded-2xl text-sm font-bold transition-all duration-200 flex items-center gap-2 ${
                   isActive(link.path)
-                    ? 'bg-blue-600/10 text-blue-600 dark:text-blue-400 font-bold shadow-sm border border-blue-500/20'
+                    ? 'bg-blue-600/10 text-blue-600 dark:text-blue-400 shadow-sm border border-blue-500/20'
                     : 'text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/80 hover:text-blue-600 dark:hover:text-blue-400'
                 }`}
               >
@@ -94,21 +94,21 @@ export const Navbar = () => {
               </Link>
             ))}
 
-            {/* Explore More Dropdown */}
+            {/* More Tools Dropdown */}
             <div className="relative">
               <button
                 onClick={() => setMoreDropdownOpen(!moreDropdownOpen)}
                 onBlur={() => setTimeout(() => setMoreDropdownOpen(false), 200)}
-                className="px-3.5 py-2 rounded-2xl text-xs xl:text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition flex items-center gap-1"
+                className="px-4 py-2.5 rounded-2xl text-sm font-bold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition flex items-center gap-1.5"
               >
-                <span>Explore More</span>
+                <span>More Tools</span>
                 <HiChevronDown className={`w-4 h-4 transition-transform duration-300 ${moreDropdownOpen ? 'rotate-180 text-blue-600' : ''}`} />
               </button>
 
               {moreDropdownOpen && (
-                <div className="absolute right-0 mt-2 w-64 glass-card rounded-3xl p-2.5 border border-slate-200/80 dark:border-slate-800 shadow-2xl space-y-1 animate-scaleUp z-50">
+                <div className="absolute right-0 mt-3 w-64 glass-card rounded-3xl p-3 border border-slate-200/80 dark:border-slate-800 shadow-2xl space-y-1 animate-scaleUp z-50">
                   <div className="px-3 py-2 text-[10px] font-extrabold uppercase tracking-wider text-slate-400">
-                    Travel Tools & Services
+                    All Travel Services
                   </div>
                   {secondaryLinks.map((item) => (
                     <Link
@@ -129,13 +129,13 @@ export const Navbar = () => {
 
           </nav>
 
-          {/* Right Actions */}
-          <div className="hidden sm:flex items-center gap-3">
+          {/* Right Action Controls with Generous Gap */}
+          <div className="hidden sm:flex items-center gap-4">
             
             {/* Wishlist Link */}
             <Link
               to="/wishlist"
-              className="relative p-2.5 rounded-2xl text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+              className="relative p-3 rounded-2xl text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
               title="Saved Wishlist"
             >
               <HiOutlineHeart className="w-6 h-6 text-rose-500" />
@@ -149,7 +149,7 @@ export const Navbar = () => {
             {/* Dark Mode Toggle */}
             <button
               onClick={toggleTheme}
-              className="p-2.5 rounded-2xl text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+              className="p-3 rounded-2xl text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
               title={isDark ? "Switch to Light Mode" : "Switch to Dark Mode"}
             >
               {isDark ? (
@@ -159,10 +159,10 @@ export const Navbar = () => {
               )}
             </button>
 
-            {/* User Profile Button */}
+            {/* User Profile Direct Link */}
             <Link
               to="/profile"
-              className="flex items-center gap-2 px-5 py-2.5 rounded-2xl bg-gradient-to-r from-blue-600 via-teal-500 to-amber-500 hover:from-blue-700 hover:to-amber-600 text-white font-extrabold text-xs shadow-lg shadow-blue-500/25 hover:shadow-blue-500/40 transition-all duration-300 hover:-translate-y-0.5"
+              className="flex items-center gap-2 px-6 py-3 rounded-2xl bg-gradient-to-r from-blue-600 via-teal-500 to-amber-500 hover:from-blue-700 hover:to-amber-600 text-white font-extrabold text-xs shadow-lg shadow-blue-500/25 hover:shadow-blue-500/40 transition-all duration-300 hover:-translate-y-0.5"
             >
               <HiOutlineUser className="w-4 h-4" />
               <span>My Account</span>
@@ -170,17 +170,17 @@ export const Navbar = () => {
 
           </div>
 
-          {/* Mobile Menu Toggle */}
+          {/* Mobile Menu Button */}
           <div className="flex sm:hidden items-center gap-2">
             <button
               onClick={toggleTheme}
-              className="p-2 rounded-xl text-slate-700 dark:text-slate-200"
+              className="p-2.5 rounded-xl text-slate-700 dark:text-slate-200"
             >
               {isDark ? <HiOutlineSun className="w-5 h-5 text-amber-400" /> : <HiOutlineMoon className="w-5 h-5" />}
             </button>
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 rounded-xl text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"
+              className="p-2.5 rounded-xl text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800"
             >
               {mobileMenuOpen ? <HiOutlineXMark className="w-7 h-7" /> : <HiOutlineBars3 className="w-7 h-7" />}
             </button>
@@ -191,16 +191,16 @@ export const Navbar = () => {
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
-        <div className="lg:hidden glass-panel border-b border-slate-200 dark:border-slate-800 px-4 pt-2 pb-6 space-y-2 max-h-[80vh] overflow-y-auto animate-fadeIn">
-          <p className="text-[10px] font-extrabold text-slate-400 uppercase tracking-widest px-3 pt-2">Main Navigation</p>
+        <div className="lg:hidden glass-panel border-b border-slate-200 dark:border-slate-800 px-6 pt-3 pb-8 space-y-3 max-h-[80vh] overflow-y-auto animate-fadeIn">
+          <p className="text-[10px] font-extrabold text-slate-400 uppercase tracking-widest px-2">Main Navigation</p>
           {primaryLinks.map((link) => (
             <Link
               key={link.path}
               to={link.path}
               onClick={() => setMobileMenuOpen(false)}
-              className={`flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-semibold transition-colors ${
+              className={`flex items-center gap-3 px-4 py-3 rounded-2xl text-sm font-bold transition-colors ${
                 isActive(link.path)
-                  ? 'bg-blue-600/10 text-blue-600 dark:text-blue-400 font-bold'
+                  ? 'bg-blue-600/10 text-blue-600 dark:text-blue-400'
                   : 'text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800'
               }`}
             >
@@ -209,7 +209,7 @@ export const Navbar = () => {
             </Link>
           ))}
 
-          <p className="text-[10px] font-extrabold text-slate-400 uppercase tracking-widest px-3 pt-4 border-t border-slate-200 dark:border-slate-800">
+          <p className="text-[10px] font-extrabold text-slate-400 uppercase tracking-widest px-2 pt-4 border-t border-slate-200 dark:border-slate-800">
             More Tools & Services
           </p>
           {secondaryLinks.map((link) => (
