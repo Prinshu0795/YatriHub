@@ -1,0 +1,72 @@
+export const restaurants = [
+  {
+    id: "r1",
+    destinationId: "mathura",
+    name: "Shankar Mithai & Bhojanalaya",
+    rating: 4.8,
+    reviews: 1240,
+    priceForTwo: 350,
+    cuisine: "North Indian, Mathura Peda, Bedmi Poori",
+    isVeg: true,
+    isJain: true,
+    distance: "500m from Janmabhoomi",
+    popularDishes: ["Mathura Peda", "Bedmi Poori & Aloo Sabzi", "Kachori Jalebi"],
+    image: "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    id: "r2",
+    destinationId: "vrindavan",
+    name: "Govinda's Restaurant (ISKCON)",
+    rating: 4.9,
+    reviews: 2100,
+    priceForTwo: 500,
+    cuisine: "Sattvik Pure Veg, International, Bakery",
+    isVeg: true,
+    isJain: true,
+    distance: "Inside ISKCON Campus",
+    popularDishes: ["Sattvik Thali", "Eggless Pastries", "Fresh Fruit Shakes"],
+    image: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    id: "r3",
+    destinationId: "varanasi",
+    name: "Kashi Chat Bhandar",
+    rating: 4.9,
+    reviews: 3400,
+    priceForTwo: 200,
+    cuisine: "Varanasi Street Food & Sweets",
+    isVeg: true,
+    isJain: true,
+    distance: "300m from Godowlia Crossing",
+    popularDishes: ["Tamatar Chaat", "Palak Patta Chaat", "Rabri Jalebi"],
+    image: "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    id: "r4",
+    destinationId: "ayodhya",
+    name: "Ram Rasoi Pure Veg",
+    rating: 4.8,
+    reviews: 890,
+    priceForTwo: 300,
+    cuisine: "Traditional Avadhi Veg Thali",
+    isVeg: true,
+    isJain: true,
+    distance: "Near Hanuman Garhi Stairs",
+    popularDishes: ["Unlimited Avadhi Thali", "Lassi", "Gajar Ka Halwa"],
+    image: "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    id: "r5",
+    destinationId: "jaipur",
+    name: "LMB (Laxmi Misthan Bhandar)",
+    rating: 4.7,
+    reviews: 2800,
+    priceForTwo: 700,
+    cuisine: "Rajasthani Thali, Ghewar, Pyaz Kachori",
+    isVeg: true,
+    isJain: true,
+    distance: "Johari Bazaar, Jaipur",
+    popularDishes: ["Dal Baati Churma", "Paneer Ghewar", "Mirchi Bada"],
+    image: "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=600&q=80"
+  }
+];
