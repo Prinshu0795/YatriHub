@@ -28,6 +28,26 @@
     border: 1px solid rgba(255, 255, 255, 0.08);
     box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
   }
+
+  .section-container {
+    width: 100%;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+  
+  @media (min-width: 640px) {
+    .section-container {
+      padding-left: 2.5rem;
+      padding-right: 2.5rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .section-container {
+      padding-left: 3rem;
+      padding-right: 3rem;
+    }
+  }
 }
 
 /* Custom Scrollbars */

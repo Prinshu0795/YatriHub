@@ -119,19 +119,19 @@ export const Home = () => {
   ];
 
   return (
-    <div className="space-y-24 pb-24">
+    <div className="w-full space-y-16 sm:space-y-24 lg:space-y-28 pb-20">
       
       {/* 1. GRAND HERO SECTION */}
-      <section className="relative min-h-[90vh] flex items-center justify-center pt-10 pb-20 overflow-hidden">
+      <section className="relative min-h-[80vh] w-full flex items-center justify-center pt-10 pb-20 sm:pt-14 sm:pb-24 lg:pt-16 lg:pb-28 overflow-hidden">
         
         {/* Cinematic Backdrop Image & Overlay */}
         <div className="absolute inset-0 z-0">
           <img
             src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=2000&q=80"
-            alt="YatriHub Hero Background"
+            alt="YatriHub Sacred Heritage Background"
             className="w-full h-full object-cover scale-105"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-slate-950/85 via-slate-950/75 to-slate-950/95 backdrop-blur-[2px]" />
+          <div className="absolute inset-0 bg-gradient-to-b from-slate-950/75 via-slate-950/60 to-slate-950/90" />
         </div>
 
         {/* Ambient Glow Bubbles */}
@@ -139,40 +139,40 @@ export const Home = () => {
         <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-amber-500/20 rounded-full blur-3xl pointer-events-none" />
 
         {/* Hero Main Content */}
-        <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-8">
+        <div className="relative z-10 w-full max-w-6xl mx-auto px-6 sm:px-10 lg:px-14 text-center space-y-10">
           
           {/* Version & Tagline Pill */}
-          <div className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full glass-panel border border-white/30 text-white text-xs font-bold shadow-2xl animate-fadeDown">
+          <div className="inline-flex items-center gap-2.5 px-6 py-3 rounded-full glass-panel border border-white/30 text-white text-xs sm:text-sm font-bold shadow-2xl animate-fadeDown">
             <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping" />
             <span>Travel Smart • Pay Fair • Stay Safe</span>
-            <span className="bg-gradient-to-r from-amber-500 to-rose-500 text-white px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider">
-              Startup v2.0
+            <span className="bg-gradient-to-r from-amber-500 to-rose-500 text-white px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-wider">
+              v2.0
             </span>
           </div>
 
           {/* Main Title */}
-          <h1 className="text-4xl sm:text-6xl md:text-7xl font-black text-white tracking-tight leading-tight">
+          <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black text-white tracking-tight leading-tight">
             India's #1 AI Copilot for <br />
             <span className="bg-gradient-to-r from-blue-400 via-teal-300 to-amber-400 bg-clip-text text-transparent">
               Smart & Safe Travel
             </span>
           </h1>
 
-          <p className="text-sm sm:text-lg text-slate-300 max-w-3xl mx-auto font-light leading-relaxed">
+          <p className="text-base sm:text-xl text-slate-300 max-w-3xl mx-auto font-light leading-relaxed">
             Plan personalized itineraries with AI, verify standard auto & cab fares, check live temple darshan wait times, and stay safe with 1-tap SOS assistance.
           </p>
 
           {/* Interactive Multi-Tab Search Box */}
-          <div className="glass-panel p-5 rounded-3xl max-w-4xl mx-auto shadow-2xl border border-white/30 text-left space-y-4">
+          <div className="glass-panel p-6 sm:p-10 lg:p-12 rounded-3xl w-full max-w-5xl mx-auto shadow-2xl border border-white/30 text-left space-y-6">
             
             {/* Search Tabs */}
-            <div className="flex items-center gap-2 border-b border-white/10 pb-3 overflow-x-auto">
+            <div className="flex items-center gap-3 border-b border-white/10 pb-4 overflow-x-auto">
               <button
                 type="button"
                 onClick={() => setActiveSearchTab('planner')}
-                className={`px-4 py-2 rounded-xl text-xs font-bold transition flex items-center gap-1.5 ${
+                className={`px-5 py-3 rounded-2xl text-xs sm:text-sm font-bold transition flex items-center gap-2 ${
                   activeSearchTab === 'planner'
-                    ? 'bg-blue-600 text-white shadow'
+                    ? 'bg-blue-600 text-white shadow-lg'
                     : 'text-slate-300 hover:bg-white/10'
                 }`}
               >
@@ -182,9 +182,9 @@ export const Home = () => {
               <button
                 type="button"
                 onClick={() => setActiveSearchTab('fare')}
-                className={`px-4 py-2 rounded-xl text-xs font-bold transition flex items-center gap-1.5 ${
+                className={`px-5 py-3 rounded-2xl text-xs sm:text-sm font-bold transition flex items-center gap-2 ${
                   activeSearchTab === 'fare'
-                    ? 'bg-emerald-600 text-white shadow'
+                    ? 'bg-emerald-600 text-white shadow-lg'
                     : 'text-slate-300 hover:bg-white/10'
                 }`}
               >
@@ -194,9 +194,9 @@ export const Home = () => {
               <button
                 type="button"
                 onClick={() => setActiveSearchTab('temple')}
-                className={`px-4 py-2 rounded-xl text-xs font-bold transition flex items-center gap-1.5 ${
+                className={`px-5 py-2.5 rounded-2xl text-xs sm:text-sm font-bold transition flex items-center gap-2 ${
                   activeSearchTab === 'temple'
-                    ? 'bg-amber-600 text-white shadow'
+                    ? 'bg-amber-600 text-white shadow-lg'
                     : 'text-slate-300 hover:bg-white/10'
                 }`}
               >
@@ -206,11 +206,11 @@ export const Home = () => {
             </div>
 
             {/* Form Fields */}
-            <form onSubmit={handleHeroSearch} className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
+            <form onSubmit={handleHeroSearch} className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
               
               {/* Field 1 */}
-              <div className="p-3 bg-white/10 dark:bg-slate-900/60 rounded-2xl border border-white/10">
-                <label className="block text-[10px] font-bold text-slate-300 uppercase tracking-wider mb-1">
+              <div className="p-4 bg-white/10 dark:bg-slate-900/60 rounded-2xl border border-white/10 space-y-1">
+                <label className="block text-[10px] font-bold text-slate-300 uppercase tracking-wider">
                   Destination
                 </label>
                 <input
@@ -223,8 +223,8 @@ export const Home = () => {
               </div>
 
               {/* Field 2 */}
-              <div className="p-3 bg-white/10 dark:bg-slate-900/60 rounded-2xl border border-white/10">
-                <label className="block text-[10px] font-bold text-slate-300 uppercase tracking-wider mb-1">
+              <div className="p-4 bg-white/10 dark:bg-slate-900/60 rounded-2xl border border-white/10 space-y-1">
+                <label className="block text-[10px] font-bold text-slate-300 uppercase tracking-wider">
                   Budget / Day
                 </label>
                 <select
@@ -240,8 +240,8 @@ export const Home = () => {
               </div>
 
               {/* Field 3 */}
-              <div className="p-3 bg-white/10 dark:bg-slate-900/60 rounded-2xl border border-white/10">
-                <label className="block text-[10px] font-bold text-slate-300 uppercase tracking-wider mb-1">
+              <div className="p-4 bg-white/10 dark:bg-slate-900/60 rounded-2xl border border-white/10 space-y-1">
+                <label className="block text-[10px] font-bold text-slate-300 uppercase tracking-wider">
                   Duration
                 </label>
                 <select
@@ -258,7 +258,7 @@ export const Home = () => {
               {/* CTA Button */}
               <button
                 type="submit"
-                className="py-3 px-6 rounded-2xl bg-gradient-to-r from-blue-600 via-teal-500 to-amber-500 hover:from-blue-700 hover:to-amber-600 text-white font-extrabold text-xs sm:text-sm shadow-xl shadow-blue-500/30 hover:scale-[1.02] active:scale-95 transition-all duration-300 flex items-center justify-center gap-2"
+                className="py-4 px-6 rounded-2xl bg-gradient-to-r from-blue-600 via-teal-500 to-amber-500 hover:from-blue-700 hover:to-amber-600 text-white font-extrabold text-xs sm:text-sm shadow-xl shadow-blue-500/30 hover:scale-[1.02] active:scale-95 transition-all duration-300 flex items-center justify-center gap-2 cursor-pointer"
               >
                 <HiOutlineSparkles className="w-5 h-5 animate-pulse" />
                 <span>Plan My Trip</span>
@@ -269,22 +269,22 @@ export const Home = () => {
           </div>
 
           {/* Floating Impact Stats Banner */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto pt-4 text-white">
-            <div className="p-4 rounded-2xl glass-panel border border-white/20 text-center">
-              <h3 className="text-2xl font-black text-blue-400">50,000+</h3>
-              <p className="text-[11px] text-slate-300 font-medium">Smart Trips Planned</p>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-5xl mx-auto pt-6 text-white">
+            <div className="p-5 sm:p-6 rounded-2xl glass-panel border border-white/20 text-center space-y-1">
+              <h3 className="text-2xl sm:text-4xl font-black text-blue-400">50,000+</h3>
+              <p className="text-xs sm:text-sm text-slate-300 font-semibold">Smart Trips Planned</p>
             </div>
-            <div className="p-4 rounded-2xl glass-panel border border-white/20 text-center">
-              <h3 className="text-2xl font-black text-emerald-400">₹1.2Cr+</h3>
-              <p className="text-[11px] text-slate-300 font-medium">Overcharging Saved</p>
+            <div className="p-5 sm:p-6 rounded-2xl glass-panel border border-white/20 text-center space-y-1">
+              <h3 className="text-2xl sm:text-4xl font-black text-emerald-400">₹1.2Cr+</h3>
+              <p className="text-xs sm:text-sm text-slate-300 font-semibold">Overcharging Saved</p>
             </div>
-            <div className="p-4 rounded-2xl glass-panel border border-white/20 text-center">
-              <h3 className="text-2xl font-black text-amber-400">100%</h3>
-              <p className="text-[11px] text-slate-300 font-medium">Verified Temple Guides</p>
+            <div className="p-5 sm:p-6 rounded-2xl glass-panel border border-white/20 text-center space-y-1">
+              <h3 className="text-2xl sm:text-4xl font-black text-amber-400">100%</h3>
+              <p className="text-xs sm:text-sm text-slate-300 font-semibold">Verified Temple Guides</p>
             </div>
-            <div className="p-4 rounded-2xl glass-panel border border-white/20 text-center">
-              <h3 className="text-2xl font-black text-rose-400">24/7</h3>
-              <p className="text-[11px] text-slate-300 font-medium">Panic SOS Protection</p>
+            <div className="p-5 sm:p-6 rounded-2xl glass-panel border border-white/20 text-center space-y-1">
+              <h3 className="text-2xl sm:text-4xl font-black text-rose-400">24/7</h3>
+              <p className="text-xs sm:text-sm text-slate-300 font-semibold">Panic SOS Protection</p>
             </div>
           </div>
 
@@ -293,7 +293,7 @@ export const Home = () => {
       </section>
 
       {/* 2. REALTIME LIVE DARSHAN & CROWD TICKER */}
-      <section className="bg-slate-900 py-3.5 border-y border-slate-800 text-xs font-semibold text-slate-300 overflow-hidden">
+      <section className="w-full bg-slate-900 py-3.5 border-y border-slate-800 text-xs font-semibold text-slate-300 overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 flex items-center gap-6 no-scrollbar overflow-x-auto whitespace-nowrap">
           <span className="flex items-center gap-1.5 text-amber-400 font-bold uppercase tracking-wider shrink-0">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" /> Live Status Ticker:
@@ -309,26 +309,26 @@ export const Home = () => {
       </section>
 
       {/* 3. POPULAR DESTINATIONS GRID */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-        <div className="flex flex-wrap items-end justify-between gap-4">
+      <section className="w-full px-6 sm:px-10 lg:px-12 space-y-8">
+        <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
             <span className="text-xs font-extrabold text-blue-600 dark:text-blue-400 uppercase tracking-widest">
               Top Sacred & Cultural Hubs
             </span>
-            <h2 className="text-3xl sm:text-4xl font-black text-slate-900 dark:text-white mt-1">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 dark:text-white mt-1">
               Explore Popular Indian Destinations
             </h2>
           </div>
           <Link
             to="/destinations"
-            className="text-sm font-bold text-blue-600 dark:text-blue-400 hover:underline flex items-center gap-1"
+            className="text-sm font-extrabold text-blue-600 dark:text-blue-400 hover:underline flex items-center gap-1.5"
           >
             <span>View All Destinations</span>
             <HiOutlineArrowRight className="w-4 h-4" />
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8 lg:gap-10">
           {destinations.map((dest) => (
             <DestinationCard key={dest.id} destination={dest} />
           ))}
@@ -336,20 +336,20 @@ export const Home = () => {
       </section>
 
       {/* 4. SMART FEATURE CARDS SHOWCASE */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-        <div className="text-center max-w-2xl mx-auto space-y-2">
+      <section className="w-full px-6 sm:px-10 lg:px-12 space-y-10">
+        <div className="text-center max-w-2xl mx-auto space-y-3">
           <span className="text-xs font-extrabold text-teal-500 uppercase tracking-widest">
             Built For Indian Travelers
           </span>
-          <h2 className="text-3xl sm:text-4xl font-black text-slate-900 dark:text-white">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 dark:text-white">
             Smart Features to Travel Fair & Stay Safe
           </h2>
-          <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+          <p className="text-xs sm:text-base text-slate-500 dark:text-slate-400 leading-relaxed">
             Every feature engineered to eliminate travel stress, fake guide scams, and unexpected transport surges.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10">
           {featureCards.map((feat, idx) => (
             <FeatureCard key={idx} {...feat} />
           ))}
@@ -357,40 +357,40 @@ export const Home = () => {
       </section>
 
       {/* 5. INTERACTIVE FAIR FARE CALCULATOR WIDGET ON HOMEPAGE */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="p-8 sm:p-12 rounded-3xl bg-gradient-to-r from-blue-950 via-slate-900 to-slate-950 text-white shadow-2xl relative overflow-hidden border border-blue-500/30">
+      <section className="w-full px-6 sm:px-10 lg:px-12">
+        <div className="p-8 sm:p-12 lg:p-16 rounded-3xl bg-gradient-to-r from-blue-950 via-slate-900 to-slate-950 text-white shadow-2xl relative overflow-hidden border border-blue-500/30">
           
-          <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+          <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             
-            <div className="space-y-4">
-              <span className="px-3.5 py-1 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-extrabold uppercase tracking-wider border border-emerald-500/30">
+            <div className="space-y-6">
+              <span className="px-4 py-1.5 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-extrabold uppercase tracking-wider border border-emerald-500/30">
                 🛡️ Standard Rate Guarantee
               </span>
-              <h2 className="text-3xl sm:text-4xl font-black text-white leading-tight">
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white leading-tight">
                 Check Standard Auto & Cab Fares Before You Pay
               </h2>
-              <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              <p className="text-xs sm:text-base text-slate-300 leading-relaxed">
                 Enter your pickup railway station or landmark and destination to view exact minimum, average, and maximum standard rates.
               </p>
 
               {/* Location Selectors */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
                 <div>
-                  <label className="block text-[10px] font-bold text-slate-400 uppercase mb-1">Pickup Point</label>
+                  <label className="block text-[10px] font-bold text-slate-400 uppercase mb-1.5">Pickup Point</label>
                   <input
                     type="text"
                     value={fareFrom}
                     onChange={(e) => setFareFrom(e.target.value)}
-                    className="w-full p-3 rounded-2xl bg-white/10 border border-white/20 text-xs text-white placeholder-slate-400"
+                    className="w-full p-3.5 rounded-2xl bg-white/10 border border-white/20 text-xs text-white placeholder-slate-400"
                   />
                 </div>
                 <div>
-                  <label className="block text-[10px] font-bold text-slate-400 uppercase mb-1">Destination Point</label>
+                  <label className="block text-[10px] font-bold text-slate-400 uppercase mb-1.5">Destination Point</label>
                   <input
                     type="text"
                     value={fareTo}
                     onChange={(e) => setFareTo(e.target.value)}
-                    className="w-full p-3 rounded-2xl bg-white/10 border border-white/20 text-xs text-white placeholder-slate-400"
+                    className="w-full p-3.5 rounded-2xl bg-white/10 border border-white/20 text-xs text-white placeholder-slate-400"
                   />
                 </div>
               </div>
@@ -398,7 +398,7 @@ export const Home = () => {
               <div className="pt-2">
                 <Link
                   to="/fare-checker"
-                  className="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-400 text-slate-950 font-black text-xs sm:text-sm hover:scale-105 transition-transform inline-flex items-center gap-2 shadow-lg"
+                  className="px-8 py-4 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-400 text-slate-950 font-black text-xs sm:text-sm hover:scale-105 transition-transform inline-flex items-center gap-2 shadow-lg"
                 >
                   <HiOutlineCalculator className="w-5 h-5" />
                   <span>Open Full Fair Fare Calculator</span>
@@ -417,26 +417,26 @@ export const Home = () => {
       </section>
 
       {/* 6. TEMPLE DARSHAN HIGHLIGHTS */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-        <div className="flex flex-wrap items-end justify-between gap-4">
+      <section className="w-full px-6 sm:px-10 lg:px-12 space-y-8">
+        <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
-            <span className="text-xs font-extrabold text-amber-500 uppercase tracking-widest flex items-center gap-1">
+            <span className="text-xs font-extrabold text-amber-500 uppercase tracking-widest flex items-center gap-1.5">
               <TbBuildingChurch className="w-4 h-4" /> Live Sacred Darshan Status
             </span>
-            <h2 className="text-3xl font-extrabold text-slate-900 dark:text-white mt-1">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 dark:text-white mt-1">
               Temple Darshan & Dress Code Directory
             </h2>
           </div>
           <Link
             to="/temple-guide"
-            className="text-sm font-bold text-amber-500 hover:underline flex items-center gap-1"
+            className="text-sm font-extrabold text-amber-500 hover:underline flex items-center gap-1.5"
           >
             <span>View All Temples</span>
             <HiOutlineArrowRight className="w-4 h-4" />
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
           {temples.slice(0, 2).map((t) => (
             <TempleCard key={t.id} temple={t} />
           ))}
@@ -444,17 +444,17 @@ export const Home = () => {
       </section>
 
       {/* 7. REVIEWS & COMMUNITY STORIES */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-        <div className="text-center max-w-xl mx-auto space-y-2">
+      <section className="w-full px-6 sm:px-10 lg:px-12 space-y-10">
+        <div className="text-center max-w-xl mx-auto space-y-3">
           <span className="text-xs font-extrabold text-amber-500 uppercase tracking-widest">
             Loved By Thousands
           </span>
-          <h2 className="text-3xl font-extrabold text-slate-900 dark:text-white">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 dark:text-white">
             Real Stories From Verified Travelers
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10">
           {reviews.map((rev) => (
             <ReviewCard key={rev.id} review={rev} />
           ))}
@@ -462,12 +462,12 @@ export const Home = () => {
       </section>
 
       {/* 8. FAQ ACCORDION SECTION */}
-      <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
-        <div className="text-center space-y-2">
+      <section className="w-full px-6 sm:px-10 lg:px-12 space-y-8">
+        <div className="text-center space-y-3">
           <span className="text-xs font-extrabold text-blue-600 dark:text-blue-400 uppercase tracking-widest">
             Got Questions?
           </span>
-          <h2 className="text-3xl font-extrabold text-slate-900 dark:text-white">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 dark:text-white">
             Frequently Asked Questions
           </h2>
         </div>
@@ -476,7 +476,7 @@ export const Home = () => {
       </section>
 
       {/* 9. BOTTOM APP & NEWSLETTER CTA BANNER */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="w-full px-6 sm:px-10 lg:px-12">
         <div className="p-8 sm:p-12 rounded-3xl bg-gradient-to-r from-blue-600 via-teal-500 to-amber-500 text-white text-center space-y-6 shadow-2xl relative overflow-hidden">
           <div className="max-w-2xl mx-auto space-y-3">
             <span className="px-3.5 py-1 rounded-full bg-white/20 backdrop-blur text-xs font-extrabold uppercase">

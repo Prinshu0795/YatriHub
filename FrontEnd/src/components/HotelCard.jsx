@@ -46,7 +46,11 @@ export const HotelCard = ({ hotel }) => {
               ₹{hotel.pricePerNight} <span className="text-xs font-normal text-slate-500">/ night</span>
             </p>
           </div>
-          <button className="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-xs transition shadow">
+          <button
+            type="button"
+            onClick={() => alert(`🏨 Booking inquiry submitted for ${hotel.name} (₹${hotel.pricePerNight}/night).\nOur travel executive will call you to confirm your stay!`)}
+            className="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-xs transition shadow cursor-pointer active:scale-95"
+          >
             Book Stay
           </button>
         </div>

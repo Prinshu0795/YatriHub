@@ -4,7 +4,7 @@ import { HiStar, HiOutlineMapPin } from 'react-icons/hi2';
 export const RestaurantCard = ({ restaurant }) => {
   return (
     <div className="glass-card rounded-3xl overflow-hidden border border-slate-200/80 dark:border-slate-800 hover:shadow-xl transition-all duration-300 flex flex-col">
-      <div className="relative h-44 w-full bg-slate-200">
+      <div className="relative h-64 sm:h-72 lg:h-80 w-full bg-slate-200 shrink-0">
         <img
           src={restaurant.image}
           alt={restaurant.name}
@@ -60,7 +60,11 @@ export const RestaurantCard = ({ restaurant }) => {
           <span className="text-xs font-semibold text-slate-700 dark:text-slate-300">
             ₹{restaurant.priceForTwo} <span className="text-slate-400 font-normal">for two</span>
           </span>
-          <button className="px-3.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-emerald-600 hover:text-white text-slate-700 dark:text-slate-200 text-xs font-semibold transition">
+          <button
+            type="button"
+            onClick={() => alert(`🍽️ ${restaurant.name} Special Menu:\n- Must Try: ${restaurant.popularDishes.join(', ')}\n- Cuisine: ${restaurant.cuisine}\n- Price: ₹${restaurant.priceForTwo} for two`)}
+            className="px-3.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-emerald-600 hover:text-white text-slate-700 dark:text-slate-200 text-xs font-semibold transition cursor-pointer active:scale-95"
+          >
             View Menu
           </button>
         </div>

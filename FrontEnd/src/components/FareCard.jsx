@@ -3,17 +3,17 @@ import { HiOutlineCalculator, HiOutlineShieldCheck, HiOutlineInformationCircle }
 
 export const FareCard = ({ fare }) => {
   return (
-    <div className="glass-card rounded-3xl p-6 border border-slate-200/80 dark:border-slate-800 space-y-6">
+    <div className="glass-card rounded-3xl p-6 sm:p-8 border border-slate-200/80 dark:border-slate-800 space-y-6 sm:space-y-8">
       
       {/* Route Header */}
-      <div className="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-slate-200/60 dark:border-slate-800">
+      <div className="flex flex-wrap items-center justify-between gap-4 pb-5 border-b border-slate-200/60 dark:border-slate-800">
         <div>
-          <span className="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400">Verified Route Matrix</span>
-          <h3 className="text-lg font-extrabold text-slate-900 dark:text-white mt-0.5">
+          <span className="text-xs font-extrabold uppercase tracking-wider text-blue-600 dark:text-blue-400">Verified Route Matrix</span>
+          <h3 className="text-xl sm:text-2xl font-black text-slate-900 dark:text-white mt-1">
             {fare.from} ➔ {fare.to}
           </h3>
         </div>
-        <div className="flex items-center gap-3 text-xs bg-slate-100 dark:bg-slate-800 px-3.5 py-2 rounded-2xl">
+        <div className="flex items-center gap-3 text-xs bg-slate-100 dark:bg-slate-800 px-4 py-2.5 rounded-2xl">
           <span>📏 <strong>{fare.distanceKm} km</strong></span>
           <span>•</span>
           <span>⏱️ <strong>~{fare.estimatedMinutes} mins</strong></span>
@@ -21,7 +21,7 @@ export const FareCard = ({ fare }) => {
       </div>
 
       {/* Modes Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         {fare.modes.map((mode, idx) => (
           <div key={idx} className="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between space-y-3 shadow-sm">
             <div>

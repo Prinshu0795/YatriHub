@@ -16,7 +16,7 @@ export const ProfileDashboard = () => {
   ];
 
   return (
-    <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+    <div className="max-w-5xl mx-auto px-6 sm:px-10 lg:px-14 py-12 sm:py-16 lg:py-20 space-y-12">
       <Breadcrumbs items={[{ label: 'My Profile' }]} />
 
       {/* User Header Card */}

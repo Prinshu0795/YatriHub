@@ -3,7 +3,7 @@ import { HiStar, HiOutlineCheckCircle } from 'react-icons/hi2';
 
 export const ReviewCard = ({ review }) => {
   return (
-    <div className="glass-card rounded-3xl p-6 border border-slate-200/80 dark:border-slate-800 space-y-4 flex flex-col justify-between hover:shadow-xl transition">
+    <div className="glass-card rounded-3xl p-6 sm:p-8 border border-slate-200/80 dark:border-slate-800 space-y-5 flex flex-col justify-between hover:shadow-xl transition">
       <div className="space-y-3">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-3">

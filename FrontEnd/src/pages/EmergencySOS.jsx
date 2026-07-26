@@ -32,18 +32,18 @@ export const EmergencySOS = () => {
   };
 
   return (
-    <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+    <div className="max-w-5xl mx-auto px-6 sm:px-10 lg:px-14 py-12 sm:py-16 lg:py-20 space-y-12">
       
       <Breadcrumbs items={[{ label: 'Emergency SOS & Safety' }]} />
 
-      <div className="text-center max-w-2xl mx-auto space-y-3">
-        <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-rose-500/10 text-rose-600 dark:text-rose-400 font-extrabold text-xs">
+      <div className="text-center max-w-3xl mx-auto space-y-4">
+        <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-rose-500/10 text-rose-600 dark:text-rose-400 font-extrabold text-xs">
           <HiOutlineExclamationTriangle className="w-4 h-4 animate-pulse text-rose-600" /> 24/7 Rapid Tourist Safety Hub
         </span>
         <h1 className="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">
           Emergency SOS & Assistance
         </h1>
-        <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+        <p className="text-xs sm:text-base text-slate-500 dark:text-slate-400 leading-relaxed">
           Instant 1-tap SOS trigger, verified helpline hotlines, live location sharing, and nearby hospital networks.
         </p>
       </div>

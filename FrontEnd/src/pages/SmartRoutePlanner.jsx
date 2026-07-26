@@ -81,30 +81,30 @@ export const SmartRoutePlanner = () => {
   const activeRoute = routes[selectedRoute];
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+    <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-14 py-12 sm:py-16 lg:py-20 space-y-12">
       
       <Breadcrumbs items={[{ label: 'Smart Route Planner' }]} />
 
-      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-        <div>
+      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6">
+        <div className="space-y-2">
           <span className="text-xs font-extrabold text-blue-600 dark:text-blue-400 uppercase tracking-widest">
             AI Map & Alley Navigator
           </span>
-          <h1 className="text-3xl font-extrabold text-slate-900 dark:text-white mt-1">
+          <h1 className="text-3xl sm:text-5xl font-black text-slate-900 dark:text-white">
             Smart Travel Routes & Navigation
           </h1>
-          <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
+          <p className="text-xs sm:text-base text-slate-500 dark:text-slate-400 max-w-2xl leading-relaxed">
             Avoid traffic bottlenecks and crowded alleyways with live route optimization.
           </p>
         </div>
       </div>
 
       {/* Split View: Sidebar Route Controls + Interactive Map */}
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
         
         {/* Sidebar Selector */}
-        <div className="space-y-4">
-          <h3 className="font-bold text-slate-900 dark:text-white text-base">Select Route Preference</h3>
+        <div className="lg:col-span-4 space-y-5">
+          <h3 className="font-extrabold text-slate-900 dark:text-white text-lg">Select Route Preference</h3>
 
           <div className="space-y-3">
             {Object.keys(routes).map((key) => {
@@ -156,7 +156,7 @@ export const SmartRoutePlanner = () => {
         </div>
 
         {/* Interactive Leaflet Map Column */}
-        <div className="lg:col-span-2 space-y-4">
+        <div className="lg:col-span-8 space-y-4">
           <div className="flex items-center justify-between text-xs text-slate-500">
             <span>Showing interactive map preview for <strong>{activeRoute.title}</strong></span>
             <span className="text-emerald-500 font-semibold">● GPS Live Sync Active</span>

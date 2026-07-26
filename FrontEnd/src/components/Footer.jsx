@@ -5,34 +5,34 @@ import { HiOutlineExclamationTriangle, HiOutlineShieldCheck, HiOutlineSparkles }
 
 export const Footer = () => {
   return (
-    <footer className="bg-slate-900 text-slate-300 pt-16 pb-12 border-t border-slate-800 relative overflow-hidden">
+    <footer className="bg-slate-900 text-slate-300 pt-20 pb-16 border-t border-slate-800 relative overflow-hidden">
       
       {/* Background Accent Gradients */}
       <div className="absolute top-0 left-1/4 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-teal-500/10 rounded-full blur-3xl pointer-events-none" />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="w-full px-6 sm:px-10 lg:px-12 relative z-10">
         
         {/* Emergency Alert Banner Ticker */}
-        <div className="mb-12 p-4 rounded-2xl bg-gradient-to-r from-rose-900/40 via-amber-900/40 to-slate-900 border border-rose-500/30 flex flex-wrap items-center justify-between gap-4">
-          <div className="flex items-center gap-3">
-            <div className="p-2 rounded-xl bg-rose-500/20 text-rose-400">
-              <HiOutlineExclamationTriangle className="w-6 h-6 animate-pulse" />
+        <div className="mb-16 p-6 rounded-3xl bg-gradient-to-r from-rose-900/40 via-amber-900/40 to-slate-900 border border-rose-500/30 flex flex-wrap items-center justify-between gap-6">
+          <div className="flex items-center gap-4">
+            <div className="p-3 rounded-2xl bg-rose-500/20 text-rose-400">
+              <HiOutlineExclamationTriangle className="w-7 h-7 animate-pulse" />
             </div>
             <div>
-              <p className="font-semibold text-white text-sm">Need Urgent Assistance while Traveling?</p>
-              <p className="text-xs text-slate-400">Access verified Tourist Police, Hospital Networks, and 1-tap SOS live location sharing.</p>
+              <p className="font-bold text-white text-base">Need Urgent Assistance while Traveling?</p>
+              <p className="text-xs text-slate-400 mt-0.5">Access verified Tourist Police, Hospital Networks, and 1-tap SOS live location sharing.</p>
             </div>
           </div>
           <Link
             to="/emergency"
-            className="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-medium text-xs shadow hover:shadow-rose-600/30 transition-all"
+            className="px-5 py-3 rounded-2xl bg-rose-600 hover:bg-rose-500 text-white font-extrabold text-xs shadow-lg hover:shadow-rose-600/30 transition-all"
           >
             Emergency SOS Center →
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-slate-800">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 lg:gap-16 pb-16 border-b border-slate-800">
           
           {/* Brand Info */}
           <div className="lg:col-span-2 space-y-4">
@@ -81,15 +81,22 @@ export const Footer = () => {
           <div>
             <h4 className="text-white font-semibold text-sm mb-4 tracking-wider uppercase">Stay Updated</h4>
             <p className="text-xs text-slate-400 mb-3">Get real-time temple darshan alerts, festive crowd predictions, and fair fare charts.</p>
-            <form onSubmit={(e) => e.preventDefault()} className="space-y-2">
+            <form
+              onSubmit={(e) => {
+                e.preventDefault();
+                alert('🎉 Subscribed! You will now receive live temple darshan alerts and fare updates.');
+              }}
+              className="space-y-2"
+            >
               <input
                 type="email"
+                required
                 placeholder="Enter your email"
                 className="w-full px-3.5 py-2 rounded-xl bg-slate-800 border border-slate-700 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-teal-400"
               />
               <button
                 type="submit"
-                className="w-full py-2 rounded-xl bg-gradient-to-r from-blue-600 to-teal-500 text-white font-medium text-xs shadow hover:opacity-90 transition"
+                className="w-full py-2.5 rounded-xl bg-gradient-to-r from-blue-600 to-teal-500 text-white font-extrabold text-xs shadow hover:opacity-90 transition cursor-pointer active:scale-95"
               >
                 Subscribe Updates
               </button>

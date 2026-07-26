@@ -3,75 +3,77 @@ import { HiOutlineClock, HiOutlineShieldCheck, HiOutlineCamera, HiOutlineMapPin,
 
 export const TempleCard = ({ temple }) => {
   return (
-    <div className="glass-card rounded-3xl overflow-hidden border border-slate-200/80 dark:border-slate-800 hover:shadow-2xl transition-all duration-300 flex flex-col justify-between hover:-translate-y-1">
+    <div className="group relative rounded-3xl overflow-hidden border border-slate-200/80 dark:border-slate-800/80 shadow-xl hover:shadow-2xl transition-all duration-500 flex flex-col justify-end min-h-[30rem] sm:min-h-[34rem] hover:-translate-y-2">
       
-      {/* Equal Ratio Image Container */}
-      <div className="relative h-60 w-full overflow-hidden bg-slate-200 dark:bg-slate-800 shrink-0">
-        <img
-          src={temple.image}
-          alt={temple.name}
-          className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-transparent to-transparent" />
-        
-        <span className="absolute top-4 left-4 px-3.5 py-1.5 rounded-2xl bg-black/60 backdrop-blur text-white text-xs font-bold border border-white/20">
+      {/* 100% Full Card Background Image */}
+      <img
+        src={temple.image}
+        alt={temple.name}
+        className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out"
+      />
+      <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/65 to-black/30" />
+
+      {/* Top Badges */}
+      <div className="absolute top-4 inset-x-4 flex items-center justify-between z-10">
+        <span className="px-4 py-2 rounded-2xl bg-black/60 backdrop-blur text-white text-xs font-bold tracking-wide border border-white/20">
           📍 {temple.city}
         </span>
-        
-        <span className="absolute top-4 right-4 px-3.5 py-1.5 rounded-2xl bg-amber-500 text-slate-950 font-extrabold text-xs shadow-lg">
+        <span className="px-4 py-2 rounded-2xl bg-amber-500 text-slate-950 font-black text-xs shadow-lg">
           ⏱️ Wait: {temple.darshanWaitTime}
         </span>
-        
-        <div className="absolute bottom-4 left-4 text-white">
-          <h3 className="text-xl font-black leading-tight">{temple.name}</h3>
-        </div>
       </div>
 
-      {/* Uniform Content Body Padding */}
-      <div className="p-6 space-y-4 flex-1">
-        {/* Timings */}
-        <div className="p-3.5 rounded-2xl bg-amber-500/10 dark:bg-amber-500/20 border border-amber-500/20 flex items-center justify-between text-xs text-amber-800 dark:text-amber-300">
+      {/* Content Overlay */}
+      <div className="relative z-10 p-6 sm:p-8 space-y-4">
+        
+        {/* Title */}
+        <h3 className="text-2xl sm:text-3xl font-black text-white group-hover:text-amber-400 transition-colors leading-tight">
+          {temple.name}
+        </h3>
+
+        {/* Timings Glass Badge */}
+        <div className="p-3 rounded-2xl bg-white/10 backdrop-blur border border-white/20 flex items-center justify-between text-xs text-white">
           <div className="flex items-center gap-2 font-bold">
-            <HiOutlineClock className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0" />
+            <HiOutlineClock className="w-4 h-4 text-amber-400 shrink-0" />
             <span>Open: {temple.openingTime} - {temple.closingTime}</span>
           </div>
-          <span className="font-extrabold text-[10px] uppercase bg-amber-500/20 px-2.5 py-1 rounded-lg">
+          <span className="font-extrabold text-[10px] uppercase bg-amber-500/30 text-amber-300 px-2.5 py-1 rounded-lg">
             {temple.crowdStatus}
           </span>
         </div>
 
-        {/* Dress Code & Camera rules */}
-        <div className="space-y-2 text-xs text-slate-600 dark:text-slate-300">
+        {/* Dress Code & Rules */}
+        <div className="space-y-1.5 text-xs text-slate-200">
           <p className="flex items-start gap-2">
-            <HiOutlineShieldCheck className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
+            <HiOutlineShieldCheck className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
             <span><strong>Dress Code:</strong> {temple.dressCode}</span>
           </p>
           <p className="flex items-start gap-2">
-            <HiOutlineCamera className="w-4 h-4 text-rose-500 shrink-0 mt-0.5" />
+            <HiOutlineCamera className="w-4 h-4 text-rose-400 shrink-0 mt-0.5" />
             <span><strong>Camera:</strong> {temple.photographyRules}</span>
           </p>
         </div>
 
         {/* History snippet */}
-        <p className="text-xs text-slate-500 dark:text-slate-400 line-clamp-2 leading-relaxed">
+        <p className="text-xs text-slate-300 line-clamp-2 leading-relaxed font-normal">
           {temple.history}
         </p>
 
-        {/* Facilities Chips */}
-        <div className="flex flex-wrap gap-2 pt-2">
-          {temple.facilities.map((fac, i) => (
-            <span key={i} className="px-3 py-1 rounded-xl bg-slate-100 dark:bg-slate-800 text-[11px] font-semibold text-slate-700 dark:text-slate-300">
-              ✓ {fac}
-            </span>
-          ))}
+        {/* Facilities & Action Button */}
+        <div className="pt-3 border-t border-white/15 flex items-center justify-between gap-4">
+          <span className="text-xs text-slate-300 flex items-center gap-1.5 font-medium">
+            <HiOutlineMapPin className="w-4 h-4 text-blue-400 shrink-0" />
+            {temple.location}
+          </span>
+          <button
+            type="button"
+            onClick={() => alert(`🛕 ${temple.name} (${temple.city})\n- Opening Hours: ${temple.openingTime} to ${temple.closingTime}\n- Live Wait: ${temple.darshanWaitTime}\n- Dress Code: ${temple.dressCode}`)}
+            className="px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 font-black text-xs transition cursor-pointer active:scale-95 shadow-lg"
+          >
+            Darshan Info 🛕
+          </button>
         </div>
-      </div>
 
-      <div className="px-6 py-4 border-t border-slate-200/60 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-900/50 flex items-center justify-between text-xs font-semibold">
-        <span className="text-slate-500 dark:text-slate-400 flex items-center gap-1.5">
-          <HiOutlineMapPin className="w-4 h-4 text-blue-500" />
-          {temple.location}
-        </span>
       </div>
     </div>
   );
