@@ -35,7 +35,23 @@ function db(): PDO
                 config('DB_HOST', '127.0.0.1'), (int) config('DB_PORT', '3306'), config('DB_NAME', 'yatrihub'));
             $options[Pdo\Mysql::ATTR_MULTI_STATEMENTS] = false;
         }
-        $pdo = new PDO($dsn, config('DB_USER'), config('DB_PASSWORD'), $options);
+        try {
+            $pdo = new PDO($dsn, config('DB_USER'), config('DB_PASSWORD'), $options);
+        } catch (PDOException $e) {
+            // Classify driver errors without logging DSNs, usernames, or credentials.
+            $message = strtolower($e->getMessage());
+            foreach (['tenant or user not found', 'certificate verify failed', 'ssl error',
+                      'password authentication failed', 'could not translate host name',
+                      'timeout expired', 'connection refused', 'permission denied',
+                      'no pg_hba.conf entry', 'circuit breaker', 'authentication failed',
+                      'invalid connection option', 'does not match host name'] as $reason) {
+                if (str_contains($message, $reason)) {
+                    error_log('Database connection failed: ' . $reason);
+                    break;
+                }
+            }
+            throw $e;
+        }
         if (postgres()) $pdo->exec('SET search_path TO yatrihub, pg_catalog');
     }
     return $pdo;

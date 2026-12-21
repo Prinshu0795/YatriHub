@@ -6,9 +6,10 @@ import {
   useRef,
   type ReactNode,
 } from "react";
-import { useNavigate } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
 import { X } from "lucide-react";
 import { api, type Guide, type Session } from "./lib";
+import catalog from "../server/guides.json";
 
 type Action = () => Promise<void>;
 type Store = {
@@ -64,7 +65,8 @@ export function Modal({
 }
 
 export function Provider({ children }: { children: ReactNode }) {
-  const [guides, setGuides] = useState<Guide[]>([]);
+  const [guides, setGuides] = useState<Guide[]>(catalog);
+  const { pathname } = useLocation();
   const [session, setSession] = useState<Session>();
   const [error, setError] = useState("");
   const [toast, setToast] = useState("");
@@ -82,20 +84,24 @@ export function Provider({ children }: { children: ReactNode }) {
   };
   const load = () => {
     setError("");
-    Promise.all([api<Guide[]>("guides"), api<Session>("session")])
-      .then(([g, s]) => {
-        if (!g.length) throw new Error("No destinations available yet.");
-        setGuides(g);
-        setSession(s);
+    api<Guide[]>("guides")
+      .then((g) => {
+        if (g.length) setGuides(g);
       })
+      .catch(() => {
+        /* The bundled guides remain available. */
+      });
+    api<Session>("session")
+      .then(setSession)
       .catch((e) => setError(e.message));
   };
   useEffect(load, []);
-  if (!session)
+  if (!session && (pathname.startsWith("/trips") || pathname === "/saved"))
     return (
       <main className="empty" role="status">
         <img src="/mark.svg" width="44" alt="YatriHub" />
-        <h2>{error || "Loading YatriHub…"}</h2>
+        <h2>{error || "Connecting to YatriHub…"}</h2>
+        {!error && <p>The first connection can take about a minute.</p>}
         {error && (
           <button className="primary" onClick={load}>
             Try again
@@ -118,6 +124,11 @@ export function Provider({ children }: { children: ReactNode }) {
     }
   };
   const account = (action?: Action) => {
+    if (!session) {
+      if (error) load();
+      notify("Connecting to your account. Please try again in a moment.");
+      return;
+    }
     if (session.user && action) {
       void run(action);
       return;
@@ -146,7 +157,15 @@ export function Provider({ children }: { children: ReactNode }) {
   const register = mode === "register";
   return (
     <Context.Provider
-      value={{ guides, session, setSession, account, run, busy, notify }}
+      value={{
+        guides,
+        session: session ?? { user: null, saved: [], trips: [], token: "" },
+        setSession,
+        account,
+        run,
+        busy,
+        notify,
+      }}
     >
       {children}
       {mode && (
@@ -165,8 +184,8 @@ export function Provider({ children }: { children: ReactNode }) {
           {mode === "account" ? (
             <div className="grid gap-4">
               <div className="break-all">
-                <strong>{session.user?.name}</strong>
-                <p>{session.user?.email}</p>
+                <strong>{session?.user?.name}</strong>
+                <p>{session?.user?.email}</p>
               </div>
               <button
                 className="primary"

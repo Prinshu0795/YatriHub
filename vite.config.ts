@@ -6,6 +6,6 @@ export default defineConfig({
   plugins: [react(), tailwindcss()],
   server: {
     proxy: { "/api": "http://127.0.0.1:8081" },
-    fs: { deny: ['.env', '.env.*', '**/.git/**', '**/.local/**', '**/server/**', '**/*.php'] }
+    fs: { deny: ['.env', '.env.*', '**/.git/**', '**/.local/**', '**/*.sql', '**/*.php'] }
   }
 })

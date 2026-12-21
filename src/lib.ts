@@ -40,7 +40,7 @@ export async function api<T>(
         ? {}
         : { "Content-Type": "application/json", "X-CSRF-Token": csrf },
     body: method === "GET" ? undefined : JSON.stringify(data),
-    signal: AbortSignal.timeout(15000),
+    signal: AbortSignal.timeout(method === "GET" ? 90000 : 30000),
   });
   if (!res.headers.get("content-type")?.includes("application/json"))
     throw new Error("Cannot reach the travel service. Please retry.");

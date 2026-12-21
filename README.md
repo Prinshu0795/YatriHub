@@ -52,6 +52,18 @@ python tests/browser.py
 
 The Node integration suite checks JSON validation, CSRF, session rotation, account isolation, data persistence, stale updates and deletion. The browser suite drives sign-up, sign-in, search, dates, trip editing, favourites and deletion on desktop and mobile. Screenshots are written to the ignored `.local` directory.
 
+## Hosted deployment
+
+Vercel builds the React site using `vercel.json`. Its `/api/*` rewrite keeps the API on the browser's origin, including HTTP-only session cookies. The frontend build removes the Apache files. Public guides ship with the site so visitors can browse while the free API instance wakes up. Account operations require a live API session.
+
+Render builds the root Dockerfile from `main` and runs PHP and Apache on port 10000. Use `/api/health` for readiness. Configure the database only in the Render service environment. The default local driver remains MySQL.
+
+For a new hosted PostgreSQL installation, run [server/postgres.sql](server/postgres.sql) once as the database owner in a dedicated database. Set a unique random password for the restricted `yatri_app` login through a secure administrator connection. Run `node deploy/seed-postgres.mjs` and apply its SQL as the owner to load or refresh the public guides. Keep the `yatrihub` schema outside the Data API. Do not give the PHP service an administrator login.
+
+Set `APP_ENV=production`, `DB_DRIVER=pgsql`, `DB_HOST` to the project's Supabase session pooler hostname, `DB_PORT=5432`, `DB_NAME=postgres`, `DB_USER=yatri_app.<project-ref>` and `DB_PASSWORD` to the private login password. The PHP client checks the server TLS certificate against system roots. Set `DB_CA` if a different trusted CA file is needed. Leave `DB_SETUP` unset for PostgreSQL. Never prefix database variables with `VITE_`.
+
+When moving the API, update the external destination in `vercel.json`. Verify the health endpoint, a deep link and the sign-in flow over HTTPS. PHP sessions use the local filesystem and can expire on redeploy or when the free service sleeps. Saved trips and accounts live in PostgreSQL. For production traffic, use always-on hosting, durable session storage, database backups and monitoring.
+
 ## Deploy on Apache 2.4
 
 1. Build with `npm ci && npm run build`. Copy `dist/` including its hidden `.htaccess` and the sibling `server/` directory into the same release folder. Only `dist/` is public. Use a PHP handler for `.php`, enable mod_rewrite and mod_headers, and allow the supplied overrides. Example inside the virtual host
