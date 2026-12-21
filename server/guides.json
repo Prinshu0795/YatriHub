@@ -1,0 +1,222 @@
+[
+  {
+    "slug": "jaipur",
+    "name": "Jaipur",
+    "state": "Rajasthan",
+    "category": "Heritage",
+    "budget": 2500,
+    "season": "October – March",
+    "description": "Start among the pink sandstone façades of the old city, then follow the road north to hilltop forts. Leave an evening free for block prints and bangles in the bazaars.",
+    "food": "Pyaaz kachori and ghewar",
+    "stops": [
+      "Hawa Mahal",
+      "City Palace",
+      "Jantar Mantar",
+      "Amber Fort",
+      "Panna Meena ka Kund",
+      "Jal Mahal",
+      "Albert Hall Museum",
+      "Johari Bazaar",
+      "Nahargarh Fort"
+    ],
+    "source": "https://www.tourism.rajasthan.gov.in/jaipur.html"
+  },
+  {
+    "slug": "manali",
+    "name": "Manali",
+    "state": "Himachal Pradesh",
+    "category": "Mountains",
+    "budget": 2800,
+    "season": "March – June",
+    "description": "Spend a slow morning among the deodars, stop at cafés around Old Manali and set aside a full day for the slopes of Solang Valley.",
+    "food": "Siddu with ghee",
+    "stops": [
+      "Hadimba Devi Temple",
+      "Old Manali",
+      "Manu Temple",
+      "Solang Valley",
+      "Nehru Kund",
+      "Mall Road",
+      "Vashisht Temple",
+      "Jogini Falls",
+      "Van Vihar"
+    ],
+    "source": "https://himachaltourism.gov.in/destination/manali/"
+  },
+  {
+    "slug": "goa",
+    "name": "Goa",
+    "state": "Goa",
+    "category": "Beaches",
+    "budget": 3200,
+    "season": "November – February",
+    "description": "This North Goa loop pairs a stretch of sandy coastline with Panaji’s colourful lanes. Follow the headlands north for a sunset above the Arabian Sea.",
+    "food": "Goan curry and bebinca",
+    "stops": [
+      "Fort Aguada",
+      "Sinquerim Beach",
+      "Candolim Beach",
+      "Fontainhas Panaji",
+      "Basilica of Bom Jesus",
+      "Miramar Beach",
+      "Anjuna Beach",
+      "Vagator Beach",
+      "Chapora Fort"
+    ],
+    "source": "https://northgoa.gov.in/places-of-interest/"
+  },
+  {
+    "slug": "agra",
+    "name": "Agra",
+    "state": "Uttar Pradesh",
+    "category": "Heritage",
+    "budget": 2200,
+    "season": "October – March",
+    "description": "See the marble and sandstone of the Mughal city from both banks of the Yamuna. Save a little time between monuments for the shops around Sadar Bazaar.",
+    "food": "Bedai and Agra petha",
+    "stops": [
+      "Taj Mahal",
+      "Agra Fort",
+      "Sadar Bazaar",
+      "Itmad-ud-Daulah",
+      "Chini Ka Rauza",
+      "Mehtab Bagh",
+      "Akbar’s Tomb Sikandra",
+      "Mariam’s Tomb",
+      "Taj Nature Walk"
+    ],
+    "source": "https://agra.nic.in/tourist-places/"
+  },
+  {
+    "slug": "varanasi",
+    "name": "Varanasi",
+    "state": "Uttar Pradesh",
+    "category": "Spiritual",
+    "budget": 1800,
+    "season": "October – March",
+    "description": "Watch the riverfront wake up at Assi Ghat, find a breakfast stall in the lanes and return to the water for evening aarti. Allow time for a quieter excursion to Sarnath.",
+    "food": "Kachori sabzi and tamatar chaat",
+    "stops": [
+      "Assi Ghat",
+      "Kashi Vishwanath Temple",
+      "Dashashwamedh Ghat",
+      "Dhamek Stupa Sarnath",
+      "Sarnath Museum",
+      "Namo Ghat",
+      "Durga Kund Temple",
+      "Tulsi Manas Mandir",
+      "Ramnagar Fort"
+    ],
+    "source": "https://varanasi.nic.in/tourist-place/ganga-ghat/"
+  },
+  {
+    "slug": "vrindavan",
+    "name": "Vrindavan",
+    "state": "Uttar Pradesh",
+    "category": "Spiritual",
+    "budget": 1500,
+    "season": "October – March",
+    "description": "Follow the lanes between Krishna temples and the banks of the Yamuna. Leave a break in the afternoon before visiting the gardens around Prem Mandir.",
+    "food": "Lassi and milk sweets",
+    "stops": [
+      "Banke Bihari Temple",
+      "Radha Vallabh Temple",
+      "Keshi Ghat",
+      "ISKCON Krishna Balaram Mandir",
+      "Raman Reti Vrindavan",
+      "Prem Mandir",
+      "Govind Dev Ji Temple",
+      "Radha Raman Temple",
+      "Nidhivan"
+    ],
+    "source": "https://mathura.nic.in/tourist-places/"
+  },
+  {
+    "slug": "ayodhya",
+    "name": "Ayodhya",
+    "state": "Uttar Pradesh",
+    "category": "Spiritual",
+    "budget": 1700,
+    "season": "October – March",
+    "description": "Walk between temple courtyards in the heart of Ayodhya and the ghats along the Sarayu. Build in extra time for queues around the main shrines.",
+    "food": "Kachori and jalebi",
+    "stops": [
+      "Hanuman Garhi",
+      "Shri Ram Janmabhoomi Mandir",
+      "Kanak Bhawan",
+      "Dashrath Mahal",
+      "Nageshwarnath Temple",
+      "Ram Ki Paidi",
+      "Tulsi Smarak Bhawan",
+      "Mani Parvat",
+      "Guptar Ghat"
+    ],
+    "source": "https://ayodhya.nic.in/places-of-interest/"
+  },
+  {
+    "slug": "mathura",
+    "name": "Mathura",
+    "state": "Uttar Pradesh",
+    "category": "Spiritual",
+    "budget": 1500,
+    "season": "October – March",
+    "description": "Wander from the temple quarter to the Yamuna through streets lined with sweet shops. Pair an evening at Vishram Ghat with a morning among the museum’s sculptures.",
+    "food": "Mathura peda and aloo kachori",
+    "stops": [
+      "Shri Krishna Janmasthan",
+      "Dwarkadhish Temple",
+      "Vishram Ghat",
+      "Government Museum Mathura",
+      "Potara Kund",
+      "Gita Mandir",
+      "Kans Qila",
+      "Bengali Ghat",
+      "Tilak Dwar"
+    ],
+    "source": "https://mathura.nic.in/tourist-places/"
+  },
+  {
+    "slug": "haridwar",
+    "name": "Haridwar",
+    "state": "Uttarakhand",
+    "category": "Spiritual",
+    "budget": 1600,
+    "season": "October – March",
+    "description": "Explore the riverside markets on foot and look back over the city from the hills. Give the ghats an evening of their own for Ganga aarti.",
+    "food": "Aloo puri and rabri",
+    "stops": [
+      "Mansa Devi Temple",
+      "Moti Bazaar",
+      "Har Ki Pauri",
+      "Chandi Devi Temple",
+      "Maya Devi Temple",
+      "Kushavarta Ghat",
+      "Daksh Mahadev Temple",
+      "Pawan Dham",
+      "Sapt Rishi Ashram"
+    ],
+    "source": "https://haridwar.nic.in/tourist-places/"
+  },
+  {
+    "slug": "udaipur",
+    "name": "Udaipur",
+    "state": "Rajasthan",
+    "category": "Heritage",
+    "budget": 2700,
+    "season": "October – March",
+    "description": "Take in the palace terraces and courtyards above Lake Pichola, then wander along the water to watch the lights come on across the old city.",
+    "food": "Dal baati churma",
+    "stops": [
+      "City Palace",
+      "Jagdish Temple",
+      "Gangaur Ghat",
+      "Saheliyon Ki Bari",
+      "Fateh Sagar Lake",
+      "Sajjangarh Monsoon Palace",
+      "Bagore Ki Haveli",
+      "Lake Pichola",
+      "Ambrai Ghat"
+    ],
+    "source": "https://www.tourism.rajasthan.gov.in/udaipur.html"
+  }
+]
