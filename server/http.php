@@ -64,8 +64,12 @@ function throttle(): void
 {
     $ip = $_SERVER['REMOTE_ADDR'] ?? 'unknown';
     $bucket = hash('sha256', $ip . ':' . intdiv(time(), 600));
-    query('INSERT INTO auth_attempts VALUES (?, 1, NOW() + INTERVAL 10 MINUTE)
-           ON DUPLICATE KEY UPDATE hits=hits+1', [$bucket]);
+    $sql = postgres()
+        ? "INSERT INTO auth_attempts VALUES (?, 1, NOW() + INTERVAL '10 minutes')
+           ON CONFLICT(bucket) DO UPDATE SET hits=auth_attempts.hits+1"
+        : 'INSERT INTO auth_attempts VALUES (?, 1, NOW() + INTERVAL 10 MINUTE)
+           ON DUPLICATE KEY UPDATE hits=hits+1';
+    query($sql, [$bucket]);
     if (random_int(1, 20) === 1) query('DELETE FROM auth_attempts WHERE expires_at < NOW()');
     if (query('SELECT hits FROM auth_attempts WHERE bucket=?', [$bucket])->fetchColumn() > 30) {
         header('Retry-After: 600');

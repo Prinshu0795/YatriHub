@@ -28,13 +28,12 @@ function authenticate(array $data, bool $register): never
     if ($register) {
         $name = field($data['name'] ?? null, 'name', 80);
         try {
-            query('INSERT INTO users (name, email, password_hash) VALUES (?, ?, ?)',
+            $id = insertId('INSERT INTO users (name, email, password_hash) VALUES (?, ?, ?)',
                 [$name, $email, password_hash($password, PASSWORD_DEFAULT)]);
         } catch (PDOException $e) {
-            if (($e->errorInfo[1] ?? 0) === 1062) fail('This email is already registered. Try signing in.', 409);
+            if (($e->errorInfo[1] ?? 0) === 1062 || $e->getCode() === '23505') fail('This email is already registered. Try signing in.', 409);
             throw $e;
         }
-        $id = (int) db()->lastInsertId();
     } else {
         $user = query('SELECT id, password_hash FROM users WHERE email=?', [$email])->fetch();
         if (!password_verify($password, $user['password_hash'] ?? '$2y$12$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2uheWG/igi.') || !$user) {

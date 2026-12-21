@@ -3,6 +3,10 @@ declare(strict_types=1);
 
 if (PHP_SAPI !== 'cli') exit(1);
 require __DIR__ . '/database.php';
+if (postgres()) {
+    fwrite(STDERR, "Use server/postgres.sql and the PostgreSQL seed script instead.\n");
+    exit(1);
+}
 foreach (explode(';', file_get_contents(__DIR__ . '/schema.sql')) as $sql) {
     if (trim($sql)) db()->exec($sql);
 }

@@ -1,0 +1,13 @@
+.local
+.env*
+.git
+dist
+node_modules
+tests
+public/api.php
+public/.htaccess
+deploy/apache.conf
+deploy/start.sh
+server/*.php
+server/*.sql
+Dockerfile

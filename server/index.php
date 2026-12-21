@@ -17,6 +17,10 @@ set_exception_handler(function (Throwable $e) {
 
 $path = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
 $method = $_SERVER['REQUEST_METHOD'];
+if ($method === 'GET' && in_array($path, ['/', '/api/health'], true)) {
+    if (!query('SELECT 1 FROM destinations LIMIT 1')->fetchColumn()) fail('No guides available.', 503);
+    respond(['service' => 'YatriHub API', 'status' => 'ok']);
+}
 if ($method === 'GET' && $path === '/api/guides') {
     $guides = query('SELECT guide FROM destinations ORDER BY position')->fetchAll(PDO::FETCH_COLUMN);
     respond(array_map(fn($guide) => json_decode($guide, true, 32, JSON_THROW_ON_ERROR), $guides));
@@ -37,7 +41,8 @@ if ($method === 'DELETE' && $path === '/api/account') leaveAccount($uid, $data);
 if (preg_match('#^/api/saved/([a-z-]+)$#D', $path, $match)) {
     $slug = destination($match[1]);
     if ($method === 'PUT') {
-        query('INSERT INTO favourites(user_id, destination) VALUES (?, ?) ON DUPLICATE KEY UPDATE user_id=user_id', [$uid, $slug]);
+        $conflict = postgres() ? ' ON CONFLICT DO NOTHING' : ' ON DUPLICATE KEY UPDATE user_id=user_id';
+        query('INSERT INTO favourites(user_id, destination) VALUES (?, ?)' . $conflict, [$uid, $slug]);
     } elseif ($method === 'DELETE') {
         query('DELETE FROM favourites WHERE user_id=? AND destination=?', [$uid, $slug]);
     } else fail('Unsupported method.', 405);

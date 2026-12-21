@@ -41,15 +41,14 @@ function writeTrip(int $uid, ?int $id, array $data): never
             db()->rollBack();
             fail('You can keep 100 trips. Delete an old trip first.');
         }
-        query('INSERT INTO trips (destination, start_date, travellers, daily_budget, itinerary, notes, user_id)
+        $id = insertId('INSERT INTO trips (destination, start_date, travellers, daily_budget, itinerary, notes, user_id)
                VALUES (?, ?, ?, ?, ?, ?, ?)', $values);
-        $id = (int) db()->lastInsertId();
         db()->commit();
         respond(['id' => $id], 201);
     }
     $revision = number($data['revision'] ?? null, 'Revision', 2147483647);
     $result = query('UPDATE trips SET destination=?, start_date=?, travellers=?, daily_budget=?, itinerary=?,
-        notes=?, revision=revision+1 WHERE user_id=? AND id=? AND revision=?', [...$values, $id, $revision]);
+        notes=?, revision=revision+1, updated_at=NOW() WHERE user_id=? AND id=? AND revision=?', [...$values, $id, $revision]);
     if (!$result->rowCount()) fail('Trip changed or no longer available. Refresh and try again.', 409);
     respond(['id' => $id]);
 }
