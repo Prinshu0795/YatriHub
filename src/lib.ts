@@ -11,6 +11,7 @@ export type Guide = {
   source: string;
 };
 export type Trip = {
+  journey?: import("./journey").Journey;
   id?: number;
   revision?: number;
   destination: string;

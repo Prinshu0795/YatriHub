@@ -1,0 +1,3406 @@
+{
+ "01.": [
+  "Andaman and Nicobar",
+  ""
+ ],
+ "01.638": [
+  "Andaman and Nicobar",
+  "Nicobar"
+ ],
+ "01.639": [
+  "Andaman and Nicobar",
+  "North  & Middle Andaman"
+ ],
+ "01.640": [
+  "Andaman and Nicobar",
+  "South Andaman"
+ ],
+ "02.": [
+  "Andhra Pradesh",
+  ""
+ ],
+ "02.534": [
+  "Andhra Pradesh",
+  ""
+ ],
+ "02.535": [
+  "Andhra Pradesh",
+  ""
+ ],
+ "02.536": [
+  "Andhra Pradesh",
+  ""
+ ],
+ "02.537": [
+  "Andhra Pradesh",
+  ""
+ ],
+ "02.539": [
+  "Andhra Pradesh",
+  ""
+ ],
+ "02.540": [
+  "Andhra Pradesh",
+  ""
+ ],
+ "02.542": [
+  "Andhra Pradesh",
+  "Srikakulam"
+ ],
+ "02.543": [
+  "Andhra Pradesh",
+  "Vizianagaram District"
+ ],
+ "02.544": [
+  "Andhra Pradesh",
+  "Visakhapatnam"
+ ],
+ "02.545": [
+  "Andhra Pradesh",
+  "East Godavari"
+ ],
+ "02.546": [
+  "Andhra Pradesh",
+  "West Godavari"
+ ],
+ "02.547": [
+  "Andhra Pradesh",
+  "Krishna"
+ ],
+ "02.548": [
+  "Andhra Pradesh",
+  "Guntur"
+ ],
+ "02.549": [
+  "Andhra Pradesh",
+  "Prakasam"
+ ],
+ "02.550": [
+  "Andhra Pradesh",
+  "Nellore"
+ ],
+ "02.551": [
+  "Andhra Pradesh",
+  "YSR district"
+ ],
+ "02.552": [
+  "Andhra Pradesh",
+  "Kurnool"
+ ],
+ "02.553": [
+  "Andhra Pradesh",
+  "Anantapur"
+ ],
+ "02.554": [
+  "Andhra Pradesh",
+  "Chittoor"
+ ],
+ "02.581": [
+  "Andhra Pradesh",
+  ""
+ ],
+ "02.602": [
+  "Andhra Pradesh",
+  ""
+ ],
+ "02.681": [
+  "Andhra Pradesh",
+  ""
+ ],
+ "02.683": [
+  "Andhra Pradesh",
+  ""
+ ],
+ "02.684": [
+  "Andhra Pradesh",
+  ""
+ ],
+ "02.687": [
+  "Andhra Pradesh",
+  ""
+ ],
+ "02.688": [
+  "Andhra Pradesh",
+  ""
+ ],
+ "02.689": [
+  "Andhra Pradesh",
+  ""
+ ],
+ "02.690": [
+  "Andhra Pradesh",
+  ""
+ ],
+ "02.691": [
+  "Andhra Pradesh",
+  ""
+ ],
+ "02.692": [
+  "Andhra Pradesh",
+  ""
+ ],
+ "02.696": [
+  "Andhra Pradesh",
+  ""
+ ],
+ "02.699": [
+  "Andhra Pradesh",
+  ""
+ ],
+ "02.743": [
+  "Andhra Pradesh",
+  "Parvathipuram Manyam"
+ ],
+ "02.744": [
+  "Andhra Pradesh",
+  "Anakapalli"
+ ],
+ "02.745": [
+  "Andhra Pradesh",
+  "Alluri Sitharama Raju"
+ ],
+ "02.746": [
+  "Andhra Pradesh",
+  "Kakinada"
+ ],
+ "02.747": [
+  "Andhra Pradesh",
+  "Konaseema"
+ ],
+ "02.748": [
+  "Andhra Pradesh",
+  "Eluru"
+ ],
+ "02.749": [
+  "Andhra Pradesh",
+  "NTR"
+ ],
+ "02.750": [
+  "Andhra Pradesh",
+  "Bapatla"
+ ],
+ "02.751": [
+  "Andhra Pradesh",
+  "Palnadu"
+ ],
+ "02.752": [
+  "Andhra Pradesh",
+  "Tirupati"
+ ],
+ "02.753": [
+  "Andhra Pradesh",
+  "Annamayya"
+ ],
+ "02.754": [
+  "Andhra Pradesh",
+  "Sri Sathya Sai"
+ ],
+ "02.755": [
+  "Andhra Pradesh",
+  "Nandyal"
+ ],
+ "02.780": [
+  "Andhra Pradesh",
+  ""
+ ],
+ "03.": [
+  "Assam",
+  ""
+ ],
+ "03.300": [
+  "Assam",
+  "Kokrajhar"
+ ],
+ "03.301": [
+  "Assam",
+  "Dhubri"
+ ],
+ "03.302": [
+  "Assam",
+  "Goalpara"
+ ],
+ "03.303": [
+  "Assam",
+  "Barpeta"
+ ],
+ "03.304": [
+  "Assam",
+  "Morigaon"
+ ],
+ "03.305": [
+  "Assam",
+  "Nagaon"
+ ],
+ "03.306": [
+  "Assam",
+  "Sonitpur"
+ ],
+ "03.307": [
+  "Assam",
+  "Lakhimpur"
+ ],
+ "03.308": [
+  "Assam",
+  "Dhemaji"
+ ],
+ "03.309": [
+  "Assam",
+  "Tinsukia"
+ ],
+ "03.310": [
+  "Assam",
+  "Dibrugarh"
+ ],
+ "03.311": [
+  "Assam",
+  "Sibsagar"
+ ],
+ "03.312": [
+  "Assam",
+  "Jorhat"
+ ],
+ "03.313": [
+  "Assam",
+  "Golaghat"
+ ],
+ "03.314": [
+  "Assam",
+  "Karbi Anglong"
+ ],
+ "03.315": [
+  "Assam",
+  "Dima Hasao District"
+ ],
+ "03.316": [
+  "Assam",
+  "Cachar"
+ ],
+ "03.317": [
+  "Assam",
+  "Karimganj"
+ ],
+ "03.318": [
+  "Assam",
+  "Hailakandi"
+ ],
+ "03.319": [
+  "Assam",
+  "Bongaigaon"
+ ],
+ "03.320": [
+  "Assam",
+  "Chirang"
+ ],
+ "03.321": [
+  "Assam",
+  "Kamrup"
+ ],
+ "03.322": [
+  "Assam",
+  "Kamrup Metropolitan"
+ ],
+ "03.323": [
+  "Assam",
+  "Nalbari"
+ ],
+ "03.324": [
+  "Assam",
+  "Baksa"
+ ],
+ "03.325": [
+  "Assam",
+  "Darrang"
+ ],
+ "03.326": [
+  "Assam",
+  "Udalguri"
+ ],
+ "03.705": [
+  "Assam",
+  "Biswanath"
+ ],
+ "03.706": [
+  "Assam",
+  "Majuli"
+ ],
+ "03.707": [
+  "Assam",
+  "South Salmara Mancachar"
+ ],
+ "03.708": [
+  "Assam",
+  "Charaideo"
+ ],
+ "03.709": [
+  "Assam",
+  "Hojai"
+ ],
+ "03.710": [
+  "Assam",
+  "West Karbi Anglong"
+ ],
+ "03.739": [
+  "Assam",
+  "Bajali"
+ ],
+ "03.756": [
+  "Assam",
+  "Tamulpur"
+ ],
+ "05.": [
+  "Chandigarh",
+  ""
+ ],
+ "05.055": [
+  "Chandigarh",
+  "Chandigarh"
+ ],
+ "07.": [
+  "Delhi",
+  ""
+ ],
+ "07.090": [
+  "Delhi",
+  "North West Delhi"
+ ],
+ "07.091": [
+  "Delhi",
+  "North Delhi"
+ ],
+ "07.092": [
+  "Delhi",
+  "North East Delhi"
+ ],
+ "07.093": [
+  "Delhi",
+  "East Delhi"
+ ],
+ "07.094": [
+  "Delhi",
+  "New Delhi"
+ ],
+ "07.095": [
+  "Delhi",
+  "Central Delhi"
+ ],
+ "07.096": [
+  "Delhi",
+  "West Delhi"
+ ],
+ "07.097": [
+  "Delhi",
+  "South West Delhi"
+ ],
+ "07.098": [
+  "Delhi",
+  "South Delhi"
+ ],
+ "07.670": [
+  "Delhi",
+  "South East"
+ ],
+ "07.671": [
+  "Delhi",
+  "Shahdara"
+ ],
+ "09.": [
+  "Gujarat",
+  ""
+ ],
+ "09.468": [
+  "Gujarat",
+  "Kutch"
+ ],
+ "09.469": [
+  "Gujarat",
+  "Banas Kantha"
+ ],
+ "09.470": [
+  "Gujarat",
+  "Patan"
+ ],
+ "09.471": [
+  "Gujarat",
+  "Mahesana"
+ ],
+ "09.472": [
+  "Gujarat",
+  "Sabarkantha"
+ ],
+ "09.473": [
+  "Gujarat",
+  "Gandhinagar"
+ ],
+ "09.474": [
+  "Gujarat",
+  "Ahmadabad"
+ ],
+ "09.475": [
+  "Gujarat",
+  "Surendranagar"
+ ],
+ "09.476": [
+  "Gujarat",
+  "Rajkot"
+ ],
+ "09.477": [
+  "Gujarat",
+  "Jamnagar"
+ ],
+ "09.478": [
+  "Gujarat",
+  "Porbandar"
+ ],
+ "09.479": [
+  "Gujarat",
+  "Junagadh"
+ ],
+ "09.480": [
+  "Gujarat",
+  "Amreli"
+ ],
+ "09.481": [
+  "Gujarat",
+  "Bhavnagar"
+ ],
+ "09.482": [
+  "Gujarat",
+  "Anand"
+ ],
+ "09.483": [
+  "Gujarat",
+  "Kheda"
+ ],
+ "09.484": [
+  "Gujarat",
+  "Panch Mahals"
+ ],
+ "09.485": [
+  "Gujarat",
+  "Dohad"
+ ],
+ "09.486": [
+  "Gujarat",
+  "Vadodara"
+ ],
+ "09.487": [
+  "Gujarat",
+  "Narmada"
+ ],
+ "09.488": [
+  "Gujarat",
+  "Bharuch"
+ ],
+ "09.489": [
+  "Gujarat",
+  "The Dangs"
+ ],
+ "09.490": [
+  "Gujarat",
+  "Navsari"
+ ],
+ "09.491": [
+  "Gujarat",
+  "Valsad"
+ ],
+ "09.492": [
+  "Gujarat",
+  "Surat"
+ ],
+ "09.493": [
+  "Gujarat",
+  "Tapi"
+ ],
+ "09.668": [
+  "Gujarat",
+  "Chhotaudepur"
+ ],
+ "09.669": [
+  "Gujarat",
+  "Mahisagar"
+ ],
+ "09.672": [
+  "Gujarat",
+  "Arvalli"
+ ],
+ "09.673": [
+  "Gujarat",
+  "Morbi"
+ ],
+ "09.674": [
+  "Gujarat",
+  "Devbhumi Dwarka"
+ ],
+ "09.675": [
+  "Gujarat",
+  "Gir Somnath"
+ ],
+ "09.676": [
+  "Gujarat",
+  "Botad"
+ ],
+ "10.": [
+  "Haryana",
+  ""
+ ],
+ "10.048": [
+  "Haryana",
+  ""
+ ],
+ "10.052": [
+  "Haryana",
+  ""
+ ],
+ "10.055": [
+  "Haryana",
+  ""
+ ],
+ "10.069": [
+  "Haryana",
+  "Panchkula"
+ ],
+ "10.070": [
+  "Haryana",
+  "Ambala"
+ ],
+ "10.071": [
+  "Haryana",
+  "Yamunanagar"
+ ],
+ "10.072": [
+  "Haryana",
+  "Kurukshetra"
+ ],
+ "10.073": [
+  "Haryana",
+  "Kaithal"
+ ],
+ "10.074": [
+  "Haryana",
+  "Karnal"
+ ],
+ "10.075": [
+  "Haryana",
+  "Panipat"
+ ],
+ "10.076": [
+  "Haryana",
+  "Sonipat"
+ ],
+ "10.077": [
+  "Haryana",
+  "Jind"
+ ],
+ "10.078": [
+  "Haryana",
+  "Fatehabad District"
+ ],
+ "10.079": [
+  "Haryana",
+  "Sirsa"
+ ],
+ "10.080": [
+  "Haryana",
+  "Hisar"
+ ],
+ "10.081": [
+  "Haryana",
+  "Bhiwani"
+ ],
+ "10.082": [
+  "Haryana",
+  "Rohtak"
+ ],
+ "10.083": [
+  "Haryana",
+  "Jhajjar"
+ ],
+ "10.084": [
+  "Haryana",
+  "Mahendragarh"
+ ],
+ "10.085": [
+  "Haryana",
+  "Rewari District"
+ ],
+ "10.086": [
+  "Haryana",
+  "Gurugram district"
+ ],
+ "10.087": [
+  "Haryana",
+  "Nuh"
+ ],
+ "10.088": [
+  "Haryana",
+  "Faridabad District"
+ ],
+ "10.089": [
+  "Haryana",
+  "Palwal"
+ ],
+ "10.102": [
+  "Haryana",
+  ""
+ ],
+ "10.701": [
+  "Haryana",
+  "Charki Dadri"
+ ],
+ "11.": [
+  "Himachal Pradesh",
+  ""
+ ],
+ "11.023": [
+  "Himachal Pradesh",
+  "Chamba"
+ ],
+ "11.024": [
+  "Himachal Pradesh",
+  "Kangra"
+ ],
+ "11.025": [
+  "Himachal Pradesh",
+  "Lahul and Spiti"
+ ],
+ "11.026": [
+  "Himachal Pradesh",
+  "Kulu"
+ ],
+ "11.027": [
+  "Himachal Pradesh",
+  "Mandi"
+ ],
+ "11.028": [
+  "Himachal Pradesh",
+  "Hamirpur"
+ ],
+ "11.029": [
+  "Himachal Pradesh",
+  "Una"
+ ],
+ "11.030": [
+  "Himachal Pradesh",
+  "Bilaspur"
+ ],
+ "11.031": [
+  "Himachal Pradesh",
+  "Solan"
+ ],
+ "11.032": [
+  "Himachal Pradesh",
+  "Sirmaur"
+ ],
+ "11.033": [
+  "Himachal Pradesh",
+  "Shimla"
+ ],
+ "11.034": [
+  "Himachal Pradesh",
+  "Kinnaur"
+ ],
+ "11.038": [
+  "Himachal Pradesh",
+  ""
+ ],
+ "12.": [
+  "Jammu and Kashmir",
+  ""
+ ],
+ "12.001": [
+  "Jammu and Kashmir",
+  "Kupwara"
+ ],
+ "12.002": [
+  "Jammu and Kashmir",
+  "Badgam"
+ ],
+ "12.005": [
+  "Jammu and Kashmir",
+  "Punch"
+ ],
+ "12.006": [
+  "Jammu and Kashmir",
+  "Rajauri"
+ ],
+ "12.007": [
+  "Jammu and Kashmir",
+  "Kathua"
+ ],
+ "12.008": [
+  "Jammu and Kashmir",
+  "Baramula"
+ ],
+ "12.009": [
+  "Jammu and Kashmir",
+  "Bandipore"
+ ],
+ "12.010": [
+  "Jammu and Kashmir",
+  "Srinagar"
+ ],
+ "12.011": [
+  "Jammu and Kashmir",
+  "Ganderbal"
+ ],
+ "12.012": [
+  "Jammu and Kashmir",
+  "Pulwama"
+ ],
+ "12.013": [
+  "Jammu and Kashmir",
+  "Shupiyan"
+ ],
+ "12.014": [
+  "Jammu and Kashmir",
+  "Anantnag"
+ ],
+ "12.015": [
+  "Jammu and Kashmir",
+  "Kulgam"
+ ],
+ "12.016": [
+  "Jammu and Kashmir",
+  "Doda"
+ ],
+ "12.017": [
+  "Jammu and Kashmir",
+  "Ramban"
+ ],
+ "12.018": [
+  "Jammu and Kashmir",
+  "Kishtwar"
+ ],
+ "12.019": [
+  "Jammu and Kashmir",
+  "Udhampur"
+ ],
+ "12.020": [
+  "Jammu and Kashmir",
+  "Reasi"
+ ],
+ "12.021": [
+  "Jammu and Kashmir",
+  "Jammu"
+ ],
+ "12.022": [
+  "Jammu and Kashmir",
+  "Samba"
+ ],
+ "13.": [
+  "Kerala",
+  ""
+ ],
+ "13.588": [
+  "Kerala",
+  "Kasaragod District"
+ ],
+ "13.589": [
+  "Kerala",
+  "Kannur"
+ ],
+ "13.590": [
+  "Kerala",
+  "Wayanad"
+ ],
+ "13.591": [
+  "Kerala",
+  "Kozhikode"
+ ],
+ "13.592": [
+  "Kerala",
+  "Malappuram"
+ ],
+ "13.593": [
+  "Kerala",
+  "Palakkad district"
+ ],
+ "13.594": [
+  "Kerala",
+  "Thrissur District"
+ ],
+ "13.595": [
+  "Kerala",
+  "Ernakulam"
+ ],
+ "13.596": [
+  "Kerala",
+  "Idukki"
+ ],
+ "13.597": [
+  "Kerala",
+  "Kottayam"
+ ],
+ "13.598": [
+  "Kerala",
+  "Alappuzha"
+ ],
+ "13.599": [
+  "Kerala",
+  "Pattanamtitta"
+ ],
+ "13.600": [
+  "Kerala",
+  "Kollam"
+ ],
+ "13.601": [
+  "Kerala",
+  "Thiruvananthapuram"
+ ],
+ "14.": [
+  "Lakshadweep",
+  ""
+ ],
+ "14.587": [
+  "Lakshadweep",
+  "Lakshadweep"
+ ],
+ "16.": [
+  "Maharashtra",
+  ""
+ ],
+ "16.497": [
+  "Maharashtra",
+  "Nandurbar"
+ ],
+ "16.498": [
+  "Maharashtra",
+  "Dhule"
+ ],
+ "16.499": [
+  "Maharashtra",
+  "Jalgaon"
+ ],
+ "16.500": [
+  "Maharashtra",
+  "Buldhana"
+ ],
+ "16.501": [
+  "Maharashtra",
+  "Akola"
+ ],
+ "16.502": [
+  "Maharashtra",
+  "Washim"
+ ],
+ "16.503": [
+  "Maharashtra",
+  "Amravati Division"
+ ],
+ "16.504": [
+  "Maharashtra",
+  "Wardha"
+ ],
+ "16.505": [
+  "Maharashtra",
+  "Nagpur Division"
+ ],
+ "16.506": [
+  "Maharashtra",
+  "Bhandara"
+ ],
+ "16.507": [
+  "Maharashtra",
+  "Gondiya"
+ ],
+ "16.508": [
+  "Maharashtra",
+  "Gadchiroli"
+ ],
+ "16.509": [
+  "Maharashtra",
+  "Chandrapur"
+ ],
+ "16.510": [
+  "Maharashtra",
+  "Yavatmal"
+ ],
+ "16.511": [
+  "Maharashtra",
+  "Nanded"
+ ],
+ "16.512": [
+  "Maharashtra",
+  "Hingoli"
+ ],
+ "16.513": [
+  "Maharashtra",
+  "Parbhani"
+ ],
+ "16.514": [
+  "Maharashtra",
+  "Jalna"
+ ],
+ "16.515": [
+  "Maharashtra",
+  "Aurangabad"
+ ],
+ "16.516": [
+  "Maharashtra",
+  "Nashik Division"
+ ],
+ "16.517": [
+  "Maharashtra",
+  "Thane"
+ ],
+ "16.518": [
+  "Maharashtra",
+  "Mumbai Suburban"
+ ],
+ "16.519": [
+  "Maharashtra",
+  "Mumbai"
+ ],
+ "16.520": [
+  "Maharashtra",
+  "Raigarh"
+ ],
+ "16.521": [
+  "Maharashtra",
+  "Pune Division"
+ ],
+ "16.522": [
+  "Maharashtra",
+  "Ahmadnagar"
+ ],
+ "16.523": [
+  "Maharashtra",
+  "Bid"
+ ],
+ "16.524": [
+  "Maharashtra",
+  "Latur"
+ ],
+ "16.525": [
+  "Maharashtra",
+  "Osmanabad"
+ ],
+ "16.526": [
+  "Maharashtra",
+  "Solapur"
+ ],
+ "16.527": [
+  "Maharashtra",
+  "Satara Division"
+ ],
+ "16.528": [
+  "Maharashtra",
+  "Ratnagiri"
+ ],
+ "16.529": [
+  "Maharashtra",
+  "Sindhudurg"
+ ],
+ "16.530": [
+  "Maharashtra",
+  "Kolhapur"
+ ],
+ "16.531": [
+  "Maharashtra",
+  "Sangli"
+ ],
+ "16.555": [
+  "Maharashtra",
+  ""
+ ],
+ "16.665": [
+  "Maharashtra",
+  "Palghar"
+ ],
+ "17.": [
+  "Manipur",
+  ""
+ ],
+ "17.272": [
+  "Manipur",
+  "Senapati"
+ ],
+ "17.273": [
+  "Manipur",
+  "Tamenglong"
+ ],
+ "17.274": [
+  "Manipur",
+  "Churachandpur"
+ ],
+ "17.275": [
+  "Manipur",
+  "Bishnupur"
+ ],
+ "17.276": [
+  "Manipur",
+  "Thoubal"
+ ],
+ "17.277": [
+  "Manipur",
+  "Imphal West"
+ ],
+ "17.278": [
+  "Manipur",
+  "Imphal East"
+ ],
+ "17.279": [
+  "Manipur",
+  "Ukhrul"
+ ],
+ "17.280": [
+  "Manipur",
+  "Chandel"
+ ],
+ "17.711": [
+  "Manipur",
+  "Kakching"
+ ],
+ "17.712": [
+  "Manipur",
+  "Kangpokpi"
+ ],
+ "17.713": [
+  "Manipur",
+  "Jiribam"
+ ],
+ "17.714": [
+  "Manipur",
+  "Noney"
+ ],
+ "17.715": [
+  "Manipur",
+  "Pherzawl"
+ ],
+ "17.716": [
+  "Manipur",
+  "Tengnoupal"
+ ],
+ "17.717": [
+  "Manipur",
+  "Kamjong"
+ ],
+ "18.": [
+  "Meghalaya",
+  ""
+ ],
+ "18.293": [
+  "Meghalaya",
+  "West Garo Hills"
+ ],
+ "18.294": [
+  "Meghalaya",
+  "East Garo Hills"
+ ],
+ "18.295": [
+  "Meghalaya",
+  "South Garo Hills"
+ ],
+ "18.296": [
+  "Meghalaya",
+  "West Khasi Hills"
+ ],
+ "18.297": [
+  "Meghalaya",
+  "Ri-Bhoi"
+ ],
+ "18.298": [
+  "Meghalaya",
+  "East Khasi Hills"
+ ],
+ "18.299": [
+  "Meghalaya",
+  "West Jaintia Hills"
+ ],
+ "18.656": [
+  "Meghalaya",
+  "North Garo Hills"
+ ],
+ "18.657": [
+  "Meghalaya",
+  "East Jaintia Hills"
+ ],
+ "18.658": [
+  "Meghalaya",
+  "South West Khasi Hills"
+ ],
+ "18.663": [
+  "Meghalaya",
+  "South West Garo Hills"
+ ],
+ "18.740": [
+  "Meghalaya",
+  "Eastern West Khasi Hills"
+ ],
+ "19.": [
+  "Karnataka",
+  ""
+ ],
+ "19.555": [
+  "Karnataka",
+  "Belgaum"
+ ],
+ "19.556": [
+  "Karnataka",
+  "Bagalkot"
+ ],
+ "19.557": [
+  "Karnataka",
+  "Bijapur"
+ ],
+ "19.558": [
+  "Karnataka",
+  "Bidar"
+ ],
+ "19.559": [
+  "Karnataka",
+  "Raichur"
+ ],
+ "19.560": [
+  "Karnataka",
+  "Koppal"
+ ],
+ "19.561": [
+  "Karnataka",
+  "Gadag"
+ ],
+ "19.562": [
+  "Karnataka",
+  "Dharwad"
+ ],
+ "19.563": [
+  "Karnataka",
+  "Uttar Kannada"
+ ],
+ "19.564": [
+  "Karnataka",
+  "Haveri"
+ ],
+ "19.565": [
+  "Karnataka",
+  "Ballari"
+ ],
+ "19.566": [
+  "Karnataka",
+  "Chitradurga"
+ ],
+ "19.567": [
+  "Karnataka",
+  "Davanagere"
+ ],
+ "19.568": [
+  "Karnataka",
+  "Shimoga"
+ ],
+ "19.569": [
+  "Karnataka",
+  "Udupi"
+ ],
+ "19.570": [
+  "Karnataka",
+  "Chikmagalur"
+ ],
+ "19.571": [
+  "Karnataka",
+  "Tumkur"
+ ],
+ "19.572": [
+  "Karnataka",
+  "Bangalore Urban"
+ ],
+ "19.573": [
+  "Karnataka",
+  "Mandya"
+ ],
+ "19.574": [
+  "Karnataka",
+  "Hassan"
+ ],
+ "19.575": [
+  "Karnataka",
+  "Dakshina Kannada"
+ ],
+ "19.576": [
+  "Karnataka",
+  "Kodagu"
+ ],
+ "19.577": [
+  "Karnataka",
+  "Mysore"
+ ],
+ "19.578": [
+  "Karnataka",
+  "Chamrajnagar"
+ ],
+ "19.579": [
+  "Karnataka",
+  "Gulbarga"
+ ],
+ "19.580": [
+  "Karnataka",
+  "Yadgir"
+ ],
+ "19.581": [
+  "Karnataka",
+  "Kolar"
+ ],
+ "19.582": [
+  "Karnataka",
+  "Chikkaballapur"
+ ],
+ "19.583": [
+  "Karnataka",
+  "Bangalore Rural"
+ ],
+ "19.584": [
+  "Karnataka",
+  "Ramanagara"
+ ],
+ "19.738": [
+  "Karnataka",
+  "Vijayanagar"
+ ],
+ "20.": [
+  "Nagaland",
+  ""
+ ],
+ "20.261": [
+  "Nagaland",
+  "Mon"
+ ],
+ "20.262": [
+  "Nagaland",
+  "Mokokchung"
+ ],
+ "20.263": [
+  "Nagaland",
+  "Zunheboto"
+ ],
+ "20.264": [
+  "Nagaland",
+  "Wokha"
+ ],
+ "20.265": [
+  "Nagaland",
+  "Dimapur"
+ ],
+ "20.266": [
+  "Nagaland",
+  "Phek"
+ ],
+ "20.267": [
+  "Nagaland",
+  "Tuensang District"
+ ],
+ "20.268": [
+  "Nagaland",
+  "Longleng"
+ ],
+ "20.269": [
+  "Nagaland",
+  "Kiphire"
+ ],
+ "20.270": [
+  "Nagaland",
+  "Kohima"
+ ],
+ "20.271": [
+  "Nagaland",
+  "Peren"
+ ],
+ "20.736": [
+  "Nagaland",
+  "Noklak"
+ ],
+ "20.757": [
+  "Nagaland",
+  "Tseminyu"
+ ],
+ "20.758": [
+  "Nagaland",
+  "Chumoukedima"
+ ],
+ "21.": [
+  "Odisha",
+  ""
+ ],
+ "21.370": [
+  "Odisha",
+  "Baragarh"
+ ],
+ "21.371": [
+  "Odisha",
+  "Jharsuguda District"
+ ],
+ "21.372": [
+  "Odisha",
+  "Sambalpur"
+ ],
+ "21.373": [
+  "Odisha",
+  "Debagarh"
+ ],
+ "21.374": [
+  "Odisha",
+  "Sundargarh"
+ ],
+ "21.375": [
+  "Odisha",
+  "Kendujhar"
+ ],
+ "21.376": [
+  "Odisha",
+  "Mayurbhanj"
+ ],
+ "21.377": [
+  "Odisha",
+  "Baleshwar"
+ ],
+ "21.378": [
+  "Odisha",
+  "Bhadrak"
+ ],
+ "21.379": [
+  "Odisha",
+  "Kendrapara"
+ ],
+ "21.380": [
+  "Odisha",
+  "Jagatsinghpur"
+ ],
+ "21.381": [
+  "Odisha",
+  "Cuttack"
+ ],
+ "21.382": [
+  "Odisha",
+  "Jajpur"
+ ],
+ "21.383": [
+  "Odisha",
+  "Dhenkanal"
+ ],
+ "21.384": [
+  "Odisha",
+  "Angul District"
+ ],
+ "21.385": [
+  "Odisha",
+  "Nayagarh District"
+ ],
+ "21.386": [
+  "Odisha",
+  "Khordha"
+ ],
+ "21.387": [
+  "Odisha",
+  "Puri"
+ ],
+ "21.388": [
+  "Odisha",
+  "Ganjam"
+ ],
+ "21.389": [
+  "Odisha",
+  "Gajapati"
+ ],
+ "21.390": [
+  "Odisha",
+  "Kandhamal"
+ ],
+ "21.391": [
+  "Odisha",
+  "Baudh"
+ ],
+ "21.392": [
+  "Odisha",
+  "Subarnapur"
+ ],
+ "21.393": [
+  "Odisha",
+  "Balangir"
+ ],
+ "21.394": [
+  "Odisha",
+  "Nuapada"
+ ],
+ "21.395": [
+  "Odisha",
+  "Kalahandi"
+ ],
+ "21.396": [
+  "Odisha",
+  "Rayagada"
+ ],
+ "21.397": [
+  "Odisha",
+  "Nabarangpur"
+ ],
+ "21.398": [
+  "Odisha",
+  "Koraput"
+ ],
+ "21.399": [
+  "Odisha",
+  "Malkangiri"
+ ],
+ "21.414": [
+  "Odisha",
+  ""
+ ],
+ "21.542": [
+  "Odisha",
+  ""
+ ],
+ "21.543": [
+  "Odisha",
+  ""
+ ],
+ "22.": [
+  "Puducherry",
+  ""
+ ],
+ "22.589": [
+  "Puducherry",
+  ""
+ ],
+ "22.635": [
+  "Puducherry",
+  "Puducherry"
+ ],
+ "22.637": [
+  "Puducherry",
+  "Karaikal"
+ ],
+ "23.": [
+  "Punjab",
+  ""
+ ],
+ "23.035": [
+  "Punjab",
+  "Gurdaspur"
+ ],
+ "23.036": [
+  "Punjab",
+  "Kapurthala"
+ ],
+ "23.037": [
+  "Punjab",
+  "Jalandhar"
+ ],
+ "23.038": [
+  "Punjab",
+  "Hoshiarpur"
+ ],
+ "23.039": [
+  "Punjab",
+  "Shahid Bhagat Singh Nagar"
+ ],
+ "23.040": [
+  "Punjab",
+  "Fatehgarh Sahib"
+ ],
+ "23.041": [
+  "Punjab",
+  "Ludhiana"
+ ],
+ "23.042": [
+  "Punjab",
+  "Moga"
+ ],
+ "23.043": [
+  "Punjab",
+  "Firozpur"
+ ],
+ "23.044": [
+  "Punjab",
+  "Muktsar"
+ ],
+ "23.045": [
+  "Punjab",
+  "Faridkot"
+ ],
+ "23.046": [
+  "Punjab",
+  "Bathinda"
+ ],
+ "23.047": [
+  "Punjab",
+  "Mansa"
+ ],
+ "23.048": [
+  "Punjab",
+  "Patiala"
+ ],
+ "23.049": [
+  "Punjab",
+  "Amritsar"
+ ],
+ "23.050": [
+  "Punjab",
+  "Tarn Taran"
+ ],
+ "23.051": [
+  "Punjab",
+  "Rupnagar"
+ ],
+ "23.052": [
+  "Punjab",
+  "Ajitgarh"
+ ],
+ "23.053": [
+  "Punjab",
+  "Sangrur"
+ ],
+ "23.054": [
+  "Punjab",
+  "Barnala"
+ ],
+ "23.055": [
+  "Punjab",
+  ""
+ ],
+ "23.069": [
+  "Punjab",
+  ""
+ ],
+ "23.070": [
+  "Punjab",
+  ""
+ ],
+ "23.072": [
+  "Punjab",
+  ""
+ ],
+ "23.651": [
+  "Punjab",
+  "Fazilka"
+ ],
+ "23.662": [
+  "Punjab",
+  "Pathankot"
+ ],
+ "23.737": [
+  "Punjab",
+  "Malerkotla"
+ ],
+ "24.": [
+  "Rajasthan",
+  ""
+ ],
+ "24.099": [
+  "Rajasthan",
+  "Ganganagar"
+ ],
+ "24.100": [
+  "Rajasthan",
+  "Hanumangarh"
+ ],
+ "24.101": [
+  "Rajasthan",
+  "Bikaner District"
+ ],
+ "24.102": [
+  "Rajasthan",
+  "Churu District"
+ ],
+ "24.103": [
+  "Rajasthan",
+  "Jhunjhunu District"
+ ],
+ "24.104": [
+  "Rajasthan",
+  "Alwar"
+ ],
+ "24.105": [
+  "Rajasthan",
+  "Bharatpur"
+ ],
+ "24.106": [
+  "Rajasthan",
+  "Dhaulpur"
+ ],
+ "24.107": [
+  "Rajasthan",
+  "Karauli"
+ ],
+ "24.108": [
+  "Rajasthan",
+  "Sawai Madhopur"
+ ],
+ "24.109": [
+  "Rajasthan",
+  "Dausa"
+ ],
+ "24.110": [
+  "Rajasthan",
+  "Jaipur"
+ ],
+ "24.111": [
+  "Rajasthan",
+  "Sikar District"
+ ],
+ "24.112": [
+  "Rajasthan",
+  "Nagaur District"
+ ],
+ "24.113": [
+  "Rajasthan",
+  "Jodhpur"
+ ],
+ "24.114": [
+  "Rajasthan",
+  "Jaisalmer"
+ ],
+ "24.115": [
+  "Rajasthan",
+  "Barmer District"
+ ],
+ "24.116": [
+  "Rajasthan",
+  "Jalore"
+ ],
+ "24.117": [
+  "Rajasthan",
+  "Sirohi"
+ ],
+ "24.118": [
+  "Rajasthan",
+  "Pali District"
+ ],
+ "24.119": [
+  "Rajasthan",
+  "Ajmer"
+ ],
+ "24.120": [
+  "Rajasthan",
+  "Tonk"
+ ],
+ "24.121": [
+  "Rajasthan",
+  "Bundi District"
+ ],
+ "24.122": [
+  "Rajasthan",
+  "Bhilwara District"
+ ],
+ "24.123": [
+  "Rajasthan",
+  "Rajsamand"
+ ],
+ "24.124": [
+  "Rajasthan",
+  "Dungarpur"
+ ],
+ "24.125": [
+  "Rajasthan",
+  "Banswara District"
+ ],
+ "24.126": [
+  "Rajasthan",
+  "Chittaurgarh"
+ ],
+ "24.127": [
+  "Rajasthan",
+  "Kota"
+ ],
+ "24.128": [
+  "Rajasthan",
+  "Baran"
+ ],
+ "24.129": [
+  "Rajasthan",
+  "Jhalawar District"
+ ],
+ "24.130": [
+  "Rajasthan",
+  "Udaipur"
+ ],
+ "24.131": [
+  "Rajasthan",
+  "Pratapgarh"
+ ],
+ "25.": [
+  "Tamil Nadu",
+  ""
+ ],
+ "25.599": [
+  "Tamil Nadu",
+  ""
+ ],
+ "25.602": [
+  "Tamil Nadu",
+  "Thiruvallur"
+ ],
+ "25.603": [
+  "Tamil Nadu",
+  "Chennai"
+ ],
+ "25.604": [
+  "Tamil Nadu",
+  "Kancheepuram"
+ ],
+ "25.605": [
+  "Tamil Nadu",
+  "Vellore"
+ ],
+ "25.606": [
+  "Tamil Nadu",
+  "Tiruvannamalai"
+ ],
+ "25.607": [
+  "Tamil Nadu",
+  "Villupuram"
+ ],
+ "25.608": [
+  "Tamil Nadu",
+  "Salem"
+ ],
+ "25.609": [
+  "Tamil Nadu",
+  "Namakkal"
+ ],
+ "25.610": [
+  "Tamil Nadu",
+  "Erode"
+ ],
+ "25.611": [
+  "Tamil Nadu",
+  "Nilgiris"
+ ],
+ "25.612": [
+  "Tamil Nadu",
+  "Dindigul"
+ ],
+ "25.613": [
+  "Tamil Nadu",
+  "Karur"
+ ],
+ "25.614": [
+  "Tamil Nadu",
+  "Tiruchirappalli"
+ ],
+ "25.615": [
+  "Tamil Nadu",
+  "Perambalur"
+ ],
+ "25.616": [
+  "Tamil Nadu",
+  "Ariyalur"
+ ],
+ "25.617": [
+  "Tamil Nadu",
+  "Cuddalore"
+ ],
+ "25.618": [
+  "Tamil Nadu",
+  "Nagapattinam"
+ ],
+ "25.619": [
+  "Tamil Nadu",
+  "Thiruvarur"
+ ],
+ "25.620": [
+  "Tamil Nadu",
+  "Thanjavur"
+ ],
+ "25.621": [
+  "Tamil Nadu",
+  "Pudukkottai"
+ ],
+ "25.622": [
+  "Tamil Nadu",
+  "Sivaganga"
+ ],
+ "25.623": [
+  "Tamil Nadu",
+  "Madurai"
+ ],
+ "25.624": [
+  "Tamil Nadu",
+  "Theni"
+ ],
+ "25.625": [
+  "Tamil Nadu",
+  "Virudhunagar"
+ ],
+ "25.626": [
+  "Tamil Nadu",
+  "Ramanathapuram"
+ ],
+ "25.627": [
+  "Tamil Nadu",
+  "Thoothukkudi"
+ ],
+ "25.628": [
+  "Tamil Nadu",
+  "Tirunelveli Kattabo"
+ ],
+ "25.629": [
+  "Tamil Nadu",
+  "Kanniyakumari"
+ ],
+ "25.630": [
+  "Tamil Nadu",
+  "Dharmapuri"
+ ],
+ "25.631": [
+  "Tamil Nadu",
+  "Krishnagiri"
+ ],
+ "25.632": [
+  "Tamil Nadu",
+  "Coimbatore"
+ ],
+ "25.633": [
+  "Tamil Nadu",
+  "Tiruppur"
+ ],
+ "25.635": [
+  "Tamil Nadu",
+  ""
+ ],
+ "25.729": [
+  "Tamil Nadu",
+  "Kallakurichi district"
+ ],
+ "25.730": [
+  "Tamil Nadu",
+  "Chengalpattu district"
+ ],
+ "25.731": [
+  "Tamil Nadu",
+  "Ranipet district"
+ ],
+ "25.732": [
+  "Tamil Nadu",
+  "Tirupattur district"
+ ],
+ "25.733": [
+  "Tamil Nadu",
+  "Tenkasi district"
+ ],
+ "25.734": [
+  "Tamil Nadu",
+  "Mayiladuthurai district"
+ ],
+ "26.": [
+  "Tripura",
+  ""
+ ],
+ "26.289": [
+  "Tripura",
+  "West Tripura"
+ ],
+ "26.290": [
+  "Tripura",
+  "South Tripura"
+ ],
+ "26.291": [
+  "Tripura",
+  "Dhalai"
+ ],
+ "26.292": [
+  "Tripura",
+  "North Tripura"
+ ],
+ "26.652": [
+  "Tripura",
+  "Khowai"
+ ],
+ "26.653": [
+  "Tripura",
+  "Sepahijala"
+ ],
+ "26.654": [
+  "Tripura",
+  "Gomati"
+ ],
+ "26.655": [
+  "Tripura",
+  "Unakoti"
+ ],
+ "28.": [
+  "West Bengal",
+  ""
+ ],
+ "28.327": [
+  "West Bengal",
+  "Darjeeling"
+ ],
+ "28.328": [
+  "West Bengal",
+  "Jalpaiguri"
+ ],
+ "28.329": [
+  "West Bengal",
+  "Cooch Behar District"
+ ],
+ "28.330": [
+  "West Bengal",
+  "Uttar Dinajpur"
+ ],
+ "28.331": [
+  "West Bengal",
+  "Dakshin Dinajpur"
+ ],
+ "28.332": [
+  "West Bengal",
+  "Malda District"
+ ],
+ "28.333": [
+  "West Bengal",
+  "Murshidabad"
+ ],
+ "28.334": [
+  "West Bengal",
+  "Birbhum"
+ ],
+ "28.335": [
+  "West Bengal",
+  "Purba Bardhaman"
+ ],
+ "28.336": [
+  "West Bengal",
+  "Nadia"
+ ],
+ "28.337": [
+  "West Bengal",
+  "North 24 Parganas"
+ ],
+ "28.338": [
+  "West Bengal",
+  "Hugli"
+ ],
+ "28.339": [
+  "West Bengal",
+  "Bankura"
+ ],
+ "28.340": [
+  "West Bengal",
+  "Puruliya"
+ ],
+ "28.341": [
+  "West Bengal",
+  "Haora"
+ ],
+ "28.342": [
+  "West Bengal",
+  "Kolkata"
+ ],
+ "28.343": [
+  "West Bengal",
+  "South 24 Parganas"
+ ],
+ "28.344": [
+  "West Bengal",
+  "Paschim Medinipur"
+ ],
+ "28.345": [
+  "West Bengal",
+  "Purba Medinipur"
+ ],
+ "28.664": [
+  "West Bengal",
+  "Alipurduar"
+ ],
+ "28.702": [
+  "West Bengal",
+  "Kalimpong"
+ ],
+ "28.703": [
+  "West Bengal",
+  "Jhargram"
+ ],
+ "28.704": [
+  "West Bengal",
+  "Paschim Bardhaman"
+ ],
+ "29.": [
+  "Sikkim",
+  ""
+ ],
+ "29.241": [
+  "Sikkim",
+  "Mangan"
+ ],
+ "29.242": [
+  "Sikkim",
+  "Gyalshing"
+ ],
+ "29.243": [
+  "Sikkim",
+  "Namchi"
+ ],
+ "29.244": [
+  "Sikkim",
+  "Gangtok"
+ ],
+ "29.741": [
+  "Sikkim",
+  "Pakyong"
+ ],
+ "29.742": [
+  "Sikkim",
+  "Soreng"
+ ],
+ "30.": [
+  "Arunachal Pradesh",
+  ""
+ ],
+ "30.245": [
+  "Arunachal Pradesh",
+  "Tawang"
+ ],
+ "30.246": [
+  "Arunachal Pradesh",
+  "West Kameng"
+ ],
+ "30.247": [
+  "Arunachal Pradesh",
+  "East Kameng"
+ ],
+ "30.248": [
+  "Arunachal Pradesh",
+  "Papum Pare"
+ ],
+ "30.249": [
+  "Arunachal Pradesh",
+  "Upper Subansiri"
+ ],
+ "30.250": [
+  "Arunachal Pradesh",
+  "West Siang"
+ ],
+ "30.251": [
+  "Arunachal Pradesh",
+  "East Siang"
+ ],
+ "30.252": [
+  "Arunachal Pradesh",
+  "Upper Siang"
+ ],
+ "30.253": [
+  "Arunachal Pradesh",
+  "Changlang"
+ ],
+ "30.254": [
+  "Arunachal Pradesh",
+  "Tirap"
+ ],
+ "30.255": [
+  "Arunachal Pradesh",
+  "Lower Subansiri"
+ ],
+ "30.256": [
+  "Arunachal Pradesh",
+  "Kurung Kumey"
+ ],
+ "30.257": [
+  "Arunachal Pradesh",
+  "Dibang Valley"
+ ],
+ "30.258": [
+  "Arunachal Pradesh",
+  "Lower Dibang Valley"
+ ],
+ "30.259": [
+  "Arunachal Pradesh",
+  "Lohit District"
+ ],
+ "30.260": [
+  "Arunachal Pradesh",
+  "Anjaw"
+ ],
+ "30.666": [
+  "Arunachal Pradesh",
+  "Longding"
+ ],
+ "30.677": [
+  "Arunachal Pradesh",
+  "Kra Daadi"
+ ],
+ "30.678": [
+  "Arunachal Pradesh",
+  "Namsai"
+ ],
+ "30.679": [
+  "Arunachal Pradesh",
+  "Siang"
+ ],
+ "30.720": [
+  "Arunachal Pradesh",
+  "Lower Siang"
+ ],
+ "30.778": [
+  "Arunachal Pradesh",
+  "Kamle"
+ ],
+ "30.783": [
+  "Arunachal Pradesh",
+  "Pakke Kessang"
+ ],
+ "30.784": [
+  "Arunachal Pradesh",
+  "Lepa Rada"
+ ],
+ "30.785": [
+  "Arunachal Pradesh",
+  "Shi Yomi"
+ ],
+ "31.": [
+  "Mizoram",
+  ""
+ ],
+ "31.281": [
+  "Mizoram",
+  "Mamit"
+ ],
+ "31.282": [
+  "Mizoram",
+  "Kolasib district"
+ ],
+ "31.283": [
+  "Mizoram",
+  "Aizawl"
+ ],
+ "31.284": [
+  "Mizoram",
+  "Champhai"
+ ],
+ "31.285": [
+  "Mizoram",
+  "Serchhip"
+ ],
+ "31.286": [
+  "Mizoram",
+  "Lunglei"
+ ],
+ "31.287": [
+  "Mizoram",
+  "Lawngtlai"
+ ],
+ "31.288": [
+  "Mizoram",
+  "Saiha"
+ ],
+ "31.726": [
+  "Mizoram",
+  "Hnahthial"
+ ],
+ "31.727": [
+  "Mizoram",
+  "Saitual"
+ ],
+ "31.728": [
+  "Mizoram",
+  "Khawzawl"
+ ],
+ "33.": [
+  "Goa",
+  ""
+ ],
+ "33.585": [
+  "Goa",
+  "North Goa"
+ ],
+ "33.586": [
+  "Goa",
+  "South Goa"
+ ],
+ "34.": [
+  "Bihar",
+  ""
+ ],
+ "34.203": [
+  "Bihar",
+  "Pashchim Champaran"
+ ],
+ "34.204": [
+  "Bihar",
+  "Purba Champaran"
+ ],
+ "34.205": [
+  "Bihar",
+  "Sheohar"
+ ],
+ "34.206": [
+  "Bihar",
+  "Sitamarhi"
+ ],
+ "34.207": [
+  "Bihar",
+  "Madhubani"
+ ],
+ "34.208": [
+  "Bihar",
+  "Supaul"
+ ],
+ "34.209": [
+  "Bihar",
+  "Araria"
+ ],
+ "34.210": [
+  "Bihar",
+  "Kishanganj"
+ ],
+ "34.211": [
+  "Bihar",
+  "Purnia"
+ ],
+ "34.212": [
+  "Bihar",
+  "Katihar"
+ ],
+ "34.213": [
+  "Bihar",
+  "Madhepura"
+ ],
+ "34.214": [
+  "Bihar",
+  "Saharsa"
+ ],
+ "34.215": [
+  "Bihar",
+  "Darbhanga"
+ ],
+ "34.216": [
+  "Bihar",
+  "Muzaffarpur"
+ ],
+ "34.217": [
+  "Bihar",
+  "Gopalganj"
+ ],
+ "34.218": [
+  "Bihar",
+  "Siwan"
+ ],
+ "34.219": [
+  "Bihar",
+  "Saran"
+ ],
+ "34.220": [
+  "Bihar",
+  "Vaishali"
+ ],
+ "34.221": [
+  "Bihar",
+  "Samastipur"
+ ],
+ "34.222": [
+  "Bihar",
+  "Begusarai"
+ ],
+ "34.223": [
+  "Bihar",
+  "Khagaria"
+ ],
+ "34.224": [
+  "Bihar",
+  "Bhagalpur"
+ ],
+ "34.225": [
+  "Bihar",
+  "Banka"
+ ],
+ "34.226": [
+  "Bihar",
+  "Munger"
+ ],
+ "34.227": [
+  "Bihar",
+  "Lakhisarai"
+ ],
+ "34.228": [
+  "Bihar",
+  "Sheikhpura"
+ ],
+ "34.229": [
+  "Bihar",
+  "Nalanda"
+ ],
+ "34.230": [
+  "Bihar",
+  "Patna"
+ ],
+ "34.231": [
+  "Bihar",
+  "Bhojpur"
+ ],
+ "34.232": [
+  "Bihar",
+  "Buxar"
+ ],
+ "34.233": [
+  "Bihar",
+  "Kaimur District"
+ ],
+ "34.234": [
+  "Bihar",
+  "Rohtas"
+ ],
+ "34.235": [
+  "Bihar",
+  "Aurangabad"
+ ],
+ "34.236": [
+  "Bihar",
+  "Gaya"
+ ],
+ "34.237": [
+  "Bihar",
+  "Nawada"
+ ],
+ "34.238": [
+  "Bihar",
+  "Jamui"
+ ],
+ "34.239": [
+  "Bihar",
+  "Jehanabad"
+ ],
+ "34.240": [
+  "Bihar",
+  "Arwal"
+ ],
+ "35.": [
+  "Madhya Pradesh",
+  ""
+ ],
+ "35.158": [
+  "Madhya Pradesh",
+  ""
+ ],
+ "35.161": [
+  "Madhya Pradesh",
+  ""
+ ],
+ "35.166": [
+  "Madhya Pradesh",
+  ""
+ ],
+ "35.167": [
+  "Madhya Pradesh",
+  ""
+ ],
+ "35.169": [
+  "Madhya Pradesh",
+  ""
+ ],
+ "35.418": [
+  "Madhya Pradesh",
+  "Sheopur"
+ ],
+ "35.419": [
+  "Madhya Pradesh",
+  "Morena"
+ ],
+ "35.420": [
+  "Madhya Pradesh",
+  "Bhind"
+ ],
+ "35.421": [
+  "Madhya Pradesh",
+  "Gwalior"
+ ],
+ "35.422": [
+  "Madhya Pradesh",
+  "Datia"
+ ],
+ "35.423": [
+  "Madhya Pradesh",
+  "Shivpuri"
+ ],
+ "35.424": [
+  "Madhya Pradesh",
+  "Tikamgarh"
+ ],
+ "35.425": [
+  "Madhya Pradesh",
+  "Chhatarpur"
+ ],
+ "35.426": [
+  "Madhya Pradesh",
+  "Panna"
+ ],
+ "35.427": [
+  "Madhya Pradesh",
+  "Sagar"
+ ],
+ "35.428": [
+  "Madhya Pradesh",
+  "Damoh"
+ ],
+ "35.429": [
+  "Madhya Pradesh",
+  "Satna"
+ ],
+ "35.430": [
+  "Madhya Pradesh",
+  "Rewa"
+ ],
+ "35.431": [
+  "Madhya Pradesh",
+  "Umaria District"
+ ],
+ "35.432": [
+  "Madhya Pradesh",
+  "Neemuch"
+ ],
+ "35.433": [
+  "Madhya Pradesh",
+  "Mandsaur"
+ ],
+ "35.434": [
+  "Madhya Pradesh",
+  "Ratlam"
+ ],
+ "35.435": [
+  "Madhya Pradesh",
+  "Ujjain"
+ ],
+ "35.436": [
+  "Madhya Pradesh",
+  "Shajapur"
+ ],
+ "35.437": [
+  "Madhya Pradesh",
+  "Dewas"
+ ],
+ "35.438": [
+  "Madhya Pradesh",
+  "Dhar"
+ ],
+ "35.439": [
+  "Madhya Pradesh",
+  "Indore"
+ ],
+ "35.440": [
+  "Madhya Pradesh",
+  "Khargone"
+ ],
+ "35.441": [
+  "Madhya Pradesh",
+  "Barwani"
+ ],
+ "35.442": [
+  "Madhya Pradesh",
+  "Rajgarh"
+ ],
+ "35.443": [
+  "Madhya Pradesh",
+  "Vidisha"
+ ],
+ "35.444": [
+  "Madhya Pradesh",
+  "Bhopal"
+ ],
+ "35.445": [
+  "Madhya Pradesh",
+  "Sehore"
+ ],
+ "35.446": [
+  "Madhya Pradesh",
+  "Raisen"
+ ],
+ "35.447": [
+  "Madhya Pradesh",
+  "Betul"
+ ],
+ "35.448": [
+  "Madhya Pradesh",
+  "Harda"
+ ],
+ "35.449": [
+  "Madhya Pradesh",
+  "Narmadapuram district"
+ ],
+ "35.450": [
+  "Madhya Pradesh",
+  "Katni"
+ ],
+ "35.451": [
+  "Madhya Pradesh",
+  "Jabalpur"
+ ],
+ "35.452": [
+  "Madhya Pradesh",
+  "Narsimhapur"
+ ],
+ "35.453": [
+  "Madhya Pradesh",
+  "Dindori"
+ ],
+ "35.454": [
+  "Madhya Pradesh",
+  "Mandla"
+ ],
+ "35.455": [
+  "Madhya Pradesh",
+  "Chhindwara"
+ ],
+ "35.456": [
+  "Madhya Pradesh",
+  "Seoni"
+ ],
+ "35.457": [
+  "Madhya Pradesh",
+  "Balaghat"
+ ],
+ "35.458": [
+  "Madhya Pradesh",
+  "Guna"
+ ],
+ "35.459": [
+  "Madhya Pradesh",
+  "Ashoknagar"
+ ],
+ "35.460": [
+  "Madhya Pradesh",
+  "Shahdol"
+ ],
+ "35.461": [
+  "Madhya Pradesh",
+  "Anuppur"
+ ],
+ "35.462": [
+  "Madhya Pradesh",
+  "Sidhi"
+ ],
+ "35.463": [
+  "Madhya Pradesh",
+  "Singrauli"
+ ],
+ "35.464": [
+  "Madhya Pradesh",
+  "Jhabua"
+ ],
+ "35.465": [
+  "Madhya Pradesh",
+  "Alirajpur"
+ ],
+ "35.466": [
+  "Madhya Pradesh",
+  "Khandwa district"
+ ],
+ "35.467": [
+  "Madhya Pradesh",
+  "Burhanpur"
+ ],
+ "35.667": [
+  "Madhya Pradesh",
+  "Agar Malwa"
+ ],
+ "35.782": [
+  "Madhya Pradesh",
+  "Niwari"
+ ],
+ "36.": [
+  "Uttar Pradesh",
+  ""
+ ],
+ "36.071": [
+  "Uttar Pradesh",
+  ""
+ ],
+ "36.074": [
+  "Uttar Pradesh",
+  ""
+ ],
+ "36.1279020": [
+  "Uttar Pradesh",
+  ""
+ ],
+ "36.132": [
+  "Uttar Pradesh",
+  "District Saharanpur"
+ ],
+ "36.133": [
+  "Uttar Pradesh",
+  "Muzaffarnagar"
+ ],
+ "36.134": [
+  "Uttar Pradesh",
+  "Bijnor"
+ ],
+ "36.135": [
+  "Uttar Pradesh",
+  "Moradabad"
+ ],
+ "36.136": [
+  "Uttar Pradesh",
+  "District Rampur"
+ ],
+ "36.137": [
+  "Uttar Pradesh",
+  "Amroha"
+ ],
+ "36.138": [
+  "Uttar Pradesh",
+  "Meerut"
+ ],
+ "36.139": [
+  "Uttar Pradesh",
+  "Baghpat"
+ ],
+ "36.140": [
+  "Uttar Pradesh",
+  "Ghaziabad"
+ ],
+ "36.141": [
+  "Uttar Pradesh",
+  "Gautam Buddha Nagar"
+ ],
+ "36.142": [
+  "Uttar Pradesh",
+  "Bulandshahr"
+ ],
+ "36.143": [
+  "Uttar Pradesh",
+  "Aligarh"
+ ],
+ "36.144": [
+  "Uttar Pradesh",
+  "Hathras"
+ ],
+ "36.145": [
+  "Uttar Pradesh",
+  "Mathura"
+ ],
+ "36.146": [
+  "Uttar Pradesh",
+  "Agra"
+ ],
+ "36.147": [
+  "Uttar Pradesh",
+  "Firozabad"
+ ],
+ "36.148": [
+  "Uttar Pradesh",
+  "Mainpuri"
+ ],
+ "36.149": [
+  "Uttar Pradesh",
+  "Budaun"
+ ],
+ "36.150": [
+  "Uttar Pradesh",
+  "Bareilly"
+ ],
+ "36.151": [
+  "Uttar Pradesh",
+  "District Pilibhit"
+ ],
+ "36.152": [
+  "Uttar Pradesh",
+  "Shajahanpur"
+ ],
+ "36.153": [
+  "Uttar Pradesh",
+  "Kheri"
+ ],
+ "36.154": [
+  "Uttar Pradesh",
+  "Sitapur"
+ ],
+ "36.155": [
+  "Uttar Pradesh",
+  "Hardoi"
+ ],
+ "36.156": [
+  "Uttar Pradesh",
+  "District Unnao"
+ ],
+ "36.157": [
+  "Uttar Pradesh",
+  "Lucknow District"
+ ],
+ "36.158": [
+  "Uttar Pradesh",
+  "District Raebareli"
+ ],
+ "36.159": [
+  "Uttar Pradesh",
+  "Ferrukhabad"
+ ],
+ "36.160": [
+  "Uttar Pradesh",
+  "Kannauj"
+ ],
+ "36.161": [
+  "Uttar Pradesh",
+  "District Etawah"
+ ],
+ "36.162": [
+  "Uttar Pradesh",
+  "Auraiya"
+ ],
+ "36.163": [
+  "Uttar Pradesh",
+  "Kanpur Dehat"
+ ],
+ "36.164": [
+  "Uttar Pradesh",
+  "Kanpur"
+ ],
+ "36.165": [
+  "Uttar Pradesh",
+  "District Jalaun"
+ ],
+ "36.166": [
+  "Uttar Pradesh",
+  "Jhansi"
+ ],
+ "36.167": [
+  "Uttar Pradesh",
+  "Lalitpur"
+ ],
+ "36.168": [
+  "Uttar Pradesh",
+  "District Hamirpur"
+ ],
+ "36.169": [
+  "Uttar Pradesh",
+  "Mahoba"
+ ],
+ "36.170": [
+  "Uttar Pradesh",
+  "District Banda"
+ ],
+ "36.171": [
+  "Uttar Pradesh",
+  "Chitrakoot"
+ ],
+ "36.172": [
+  "Uttar Pradesh",
+  "Fatehpur"
+ ],
+ "36.173": [
+  "Uttar Pradesh",
+  "District Pratapgarh"
+ ],
+ "36.174": [
+  "Uttar Pradesh",
+  "Kaushambi District"
+ ],
+ "36.175": [
+  "Uttar Pradesh",
+  "Prayagraj"
+ ],
+ "36.176": [
+  "Uttar Pradesh",
+  "Bara Banki"
+ ],
+ "36.177": [
+  "Uttar Pradesh",
+  "Ayodhya"
+ ],
+ "36.178": [
+  "Uttar Pradesh",
+  "Ambedkar Nagar"
+ ],
+ "36.179": [
+  "Uttar Pradesh",
+  "District Sultanpur"
+ ],
+ "36.180": [
+  "Uttar Pradesh",
+  "Bahraich"
+ ],
+ "36.181": [
+  "Uttar Pradesh",
+  "Shrawasti"
+ ],
+ "36.182": [
+  "Uttar Pradesh",
+  "Balrampur"
+ ],
+ "36.183": [
+  "Uttar Pradesh",
+  "Gonda"
+ ],
+ "36.184": [
+  "Uttar Pradesh",
+  "Siddharthnagar"
+ ],
+ "36.185": [
+  "Uttar Pradesh",
+  "Basti"
+ ],
+ "36.186": [
+  "Uttar Pradesh",
+  "Sant Kabir Nagar"
+ ],
+ "36.187": [
+  "Uttar Pradesh",
+  "Maharajganj"
+ ],
+ "36.188": [
+  "Uttar Pradesh",
+  "Gorakhpur"
+ ],
+ "36.189": [
+  "Uttar Pradesh",
+  "Kushinagar"
+ ],
+ "36.190": [
+  "Uttar Pradesh",
+  "Deoria"
+ ],
+ "36.191": [
+  "Uttar Pradesh",
+  "Azamgarh"
+ ],
+ "36.192": [
+  "Uttar Pradesh",
+  "Mau"
+ ],
+ "36.193": [
+  "Uttar Pradesh",
+  "Ballia"
+ ],
+ "36.194": [
+  "Uttar Pradesh",
+  "Jaunpur"
+ ],
+ "36.195": [
+  "Uttar Pradesh",
+  "Ghazipur"
+ ],
+ "36.196": [
+  "Uttar Pradesh",
+  "Chandauli District"
+ ],
+ "36.197": [
+  "Uttar Pradesh",
+  "Varanasi"
+ ],
+ "36.198": [
+  "Uttar Pradesh",
+  "Bhadohi"
+ ],
+ "36.199": [
+  "Uttar Pradesh",
+  "Mirzapur"
+ ],
+ "36.200": [
+  "Uttar Pradesh",
+  "Sonbhadra"
+ ],
+ "36.201": [
+  "Uttar Pradesh",
+  "Etah District"
+ ],
+ "36.202": [
+  "Uttar Pradesh",
+  "Kasganj"
+ ],
+ "36.420": [
+  "Uttar Pradesh",
+  ""
+ ],
+ "36.422": [
+  "Uttar Pradesh",
+  ""
+ ],
+ "36.424": [
+  "Uttar Pradesh",
+  ""
+ ],
+ "36.640": [
+  "Uttar Pradesh",
+  "Amethi"
+ ],
+ "36.659": [
+  "Uttar Pradesh",
+  "Sambhal"
+ ],
+ "36.660": [
+  "Uttar Pradesh",
+  "Shamli"
+ ],
+ "36.661": [
+  "Uttar Pradesh",
+  "Hapur"
+ ],
+ "37.": [
+  "Chhattisgarh",
+  ""
+ ],
+ "37.400": [
+  "Chhattisgarh",
+  "Koriya"
+ ],
+ "37.401": [
+  "Chhattisgarh",
+  "Surguja"
+ ],
+ "37.402": [
+  "Chhattisgarh",
+  "Jashpur"
+ ],
+ "37.403": [
+  "Chhattisgarh",
+  "Raigarh"
+ ],
+ "37.404": [
+  "Chhattisgarh",
+  "Korba"
+ ],
+ "37.405": [
+  "Chhattisgarh",
+  "Janjgir-Champa"
+ ],
+ "37.406": [
+  "Chhattisgarh",
+  "Bilaspur"
+ ],
+ "37.407": [
+  "Chhattisgarh",
+  "Kabeerdham"
+ ],
+ "37.408": [
+  "Chhattisgarh",
+  "Raj Nandgaon"
+ ],
+ "37.409": [
+  "Chhattisgarh",
+  "Durg"
+ ],
+ "37.410": [
+  "Chhattisgarh",
+  "Raipur"
+ ],
+ "37.411": [
+  "Chhattisgarh",
+  "Mahasamund"
+ ],
+ "37.412": [
+  "Chhattisgarh",
+  "Dhamtari"
+ ],
+ "37.413": [
+  "Chhattisgarh",
+  "Uttar Bastar Kanker"
+ ],
+ "37.414": [
+  "Chhattisgarh",
+  "Bastar"
+ ],
+ "37.415": [
+  "Chhattisgarh",
+  "Narayanpur"
+ ],
+ "37.416": [
+  "Chhattisgarh",
+  "Dakshin Bastar Dantewada"
+ ],
+ "37.417": [
+  "Chhattisgarh",
+  "Bijapur"
+ ],
+ "37.642": [
+  "Chhattisgarh",
+  "Sukma"
+ ],
+ "37.643": [
+  "Chhattisgarh",
+  "Kondagaon"
+ ],
+ "37.644": [
+  "Chhattisgarh",
+  "Baloda Bazar"
+ ],
+ "37.645": [
+  "Chhattisgarh",
+  "Gariyaband"
+ ],
+ "37.646": [
+  "Chhattisgarh",
+  "Balod"
+ ],
+ "37.647": [
+  "Chhattisgarh",
+  "Mungeli"
+ ],
+ "37.648": [
+  "Chhattisgarh",
+  "Surajpur"
+ ],
+ "37.649": [
+  "Chhattisgarh",
+  "Balrampur"
+ ],
+ "37.650": [
+  "Chhattisgarh",
+  "Bemetara"
+ ],
+ "37.734": [
+  "Chhattisgarh",
+  "Gaurella Pendra Marwahi"
+ ],
+ "37.759": [
+  "Chhattisgarh",
+  "Khairgarh Chhuikhadan Gandai"
+ ],
+ "37.760": [
+  "Chhattisgarh",
+  "Manendragarh Chirimiri Bharatpur"
+ ],
+ "37.761": [
+  "Chhattisgarh",
+  "Mohla Manpur Ambagarh Chouki"
+ ],
+ "37.762": [
+  "Chhattisgarh",
+  "Sakti"
+ ],
+ "37.763": [
+  "Chhattisgarh",
+  "Sarangarh Bilaigarh"
+ ],
+ "38.": [
+  "Jharkhand",
+  ""
+ ],
+ "38.346": [
+  "Jharkhand",
+  "Garhwa"
+ ],
+ "38.347": [
+  "Jharkhand",
+  "Chatra"
+ ],
+ "38.348": [
+  "Jharkhand",
+  "Kodarma"
+ ],
+ "38.349": [
+  "Jharkhand",
+  "Giridih"
+ ],
+ "38.350": [
+  "Jharkhand",
+  "Deogarh"
+ ],
+ "38.351": [
+  "Jharkhand",
+  "Godda"
+ ],
+ "38.352": [
+  "Jharkhand",
+  "Sahibganj"
+ ],
+ "38.353": [
+  "Jharkhand",
+  "Pakur"
+ ],
+ "38.354": [
+  "Jharkhand",
+  "Dhanbad"
+ ],
+ "38.355": [
+  "Jharkhand",
+  "Bokaro"
+ ],
+ "38.356": [
+  "Jharkhand",
+  "Lohardaga"
+ ],
+ "38.357": [
+  "Jharkhand",
+  "Purbi Singhbhum"
+ ],
+ "38.358": [
+  "Jharkhand",
+  "Palamu"
+ ],
+ "38.359": [
+  "Jharkhand",
+  "Latehar"
+ ],
+ "38.360": [
+  "Jharkhand",
+  "Hazaribag"
+ ],
+ "38.361": [
+  "Jharkhand",
+  "Ramgarh"
+ ],
+ "38.362": [
+  "Jharkhand",
+  "Dumka"
+ ],
+ "38.363": [
+  "Jharkhand",
+  "Jamtara"
+ ],
+ "38.364": [
+  "Jharkhand",
+  "Ranchi"
+ ],
+ "38.365": [
+  "Jharkhand",
+  "Khunti"
+ ],
+ "38.366": [
+  "Jharkhand",
+  "Gumla"
+ ],
+ "38.367": [
+  "Jharkhand",
+  "Simdega"
+ ],
+ "38.368": [
+  "Jharkhand",
+  "Pashchim Singhbhum"
+ ],
+ "38.369": [
+  "Jharkhand",
+  "Saraikela"
+ ],
+ "39.": [
+  "Uttarakhand",
+  ""
+ ],
+ "39.032": [
+  "Uttarakhand",
+  ""
+ ],
+ "39.056": [
+  "Uttarakhand",
+  "Uttarkashi"
+ ],
+ "39.057": [
+  "Uttarakhand",
+  "Chamoli"
+ ],
+ "39.058": [
+  "Uttarakhand",
+  "Rudraprayag"
+ ],
+ "39.059": [
+  "Uttarakhand",
+  "Tehri Garhwal"
+ ],
+ "39.060": [
+  "Uttarakhand",
+  "Dehradun"
+ ],
+ "39.061": [
+  "Uttarakhand",
+  "Garhwal"
+ ],
+ "39.062": [
+  "Uttarakhand",
+  "Pithoragarh"
+ ],
+ "39.063": [
+  "Uttarakhand",
+  "Bageshwar"
+ ],
+ "39.064": [
+  "Uttarakhand",
+  "Almora"
+ ],
+ "39.065": [
+  "Uttarakhand",
+  "Champawat"
+ ],
+ "39.066": [
+  "Uttarakhand",
+  "Nainital"
+ ],
+ "39.067": [
+  "Uttarakhand",
+  "Udham Singh Nagar"
+ ],
+ "39.068": [
+  "Uttarakhand",
+  "Haridwar"
+ ],
+ "39.132": [
+  "Uttarakhand",
+  ""
+ ],
+ "40.": [
+  "Telangana",
+  ""
+ ],
+ "40.532": [
+  "Telangana",
+  "Adilabad"
+ ],
+ "40.533": [
+  "Telangana",
+  "Nizamabad"
+ ],
+ "40.534": [
+  "Telangana",
+  "Karimnagar"
+ ],
+ "40.535": [
+  "Telangana",
+  "Medak"
+ ],
+ "40.536": [
+  "Telangana",
+  "Hyderabad"
+ ],
+ "40.537": [
+  "Telangana",
+  "Rangareddi"
+ ],
+ "40.538": [
+  "Telangana",
+  "Mahbubnagar"
+ ],
+ "40.539": [
+  "Telangana",
+  "Nalgonda District"
+ ],
+ "40.540": [
+  "Telangana",
+  "Warangal Rural"
+ ],
+ "40.541": [
+  "Telangana",
+  "Khammam"
+ ],
+ "40.680": [
+  "Telangana",
+  "Nirmal"
+ ],
+ "40.681": [
+  "Telangana",
+  "Jagitial"
+ ],
+ "40.682": [
+  "Telangana",
+  "Peddapalli"
+ ],
+ "40.683": [
+  "Telangana",
+  "Rajanna Sircilla"
+ ],
+ "40.684": [
+  "Telangana",
+  "Mancherial"
+ ],
+ "40.685": [
+  "Telangana",
+  "Kamareddy"
+ ],
+ "40.686": [
+  "Telangana",
+  "Hanamkonda"
+ ],
+ "40.687": [
+  "Telangana",
+  "Jayashankar Bhupalapally"
+ ],
+ "40.688": [
+  "Telangana",
+  "Mahabubabad"
+ ],
+ "40.689": [
+  "Telangana",
+  "Jangoan"
+ ],
+ "40.690": [
+  "Telangana",
+  "Bhadradri Kothagudem"
+ ],
+ "40.691": [
+  "Telangana",
+  "Sangareddy"
+ ],
+ "40.692": [
+  "Telangana",
+  "Siddipet"
+ ],
+ "40.693": [
+  "Telangana",
+  "Wanaparthy"
+ ],
+ "40.694": [
+  "Telangana",
+  "Nagarkurnool"
+ ],
+ "40.695": [
+  "Telangana",
+  "Jogulamba Gadwal"
+ ],
+ "40.696": [
+  "Telangana",
+  "Suryapet"
+ ],
+ "40.697": [
+  "Telangana",
+  "Yadadri Bhuvanagiri"
+ ],
+ "40.698": [
+  "Telangana",
+  "Vikarabad"
+ ],
+ "40.699": [
+  "Telangana",
+  "Kumuram Bheem Asifabad"
+ ],
+ "40.700": [
+  "Telangana",
+  "Medchal Malkajgiri"
+ ],
+ "40.780": [
+  "Telangana",
+  "Mulugu"
+ ],
+ "40.781": [
+  "Telangana",
+  "Narayanpet"
+ ],
+ "41.": [
+  "Ladakh",
+  ""
+ ],
+ "41.003": [
+  "Ladakh",
+  "Leh"
+ ],
+ "41.004": [
+  "Ladakh",
+  "Kargil"
+ ],
+ "41.009": [
+  "Ladakh",
+  ""
+ ],
+ "41.010": [
+  "Ladakh",
+  ""
+ ],
+ "41.011": [
+  "Ladakh",
+  ""
+ ],
+ "41.014": [
+  "Ladakh",
+  ""
+ ],
+ "41.018": [
+  "Ladakh",
+  ""
+ ],
+ "52.": [
+  "Dadra and Nagar Haveli and Daman and Diu",
+  ""
+ ],
+ "52.494": [
+  "Dadra and Nagar Haveli and Daman and Diu",
+  "Diu"
+ ],
+ "52.495": [
+  "Dadra and Nagar Haveli and Daman and Diu",
+  "Daman District"
+ ],
+ "52.496": [
+  "Dadra and Nagar Haveli and Daman and Diu",
+  "Dadra & Nagar Haveli"
+ ]
+}

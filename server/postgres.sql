@@ -26,7 +26,9 @@ CREATE TABLE IF NOT EXISTS yatrihub.favourites (
 CREATE TABLE IF NOT EXISTS yatrihub.trips (
   id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
   user_id bigint NOT NULL REFERENCES yatrihub.users ON DELETE CASCADE,
-  destination varchar(40) NOT NULL REFERENCES yatrihub.destinations,
+  destination varchar(40) REFERENCES yatrihub.destinations,
+  journey jsonb,
+  CONSTRAINT trip_has_destination CHECK (destination IS NOT NULL OR journey IS NOT NULL),
   start_date date NOT NULL,
   travellers smallint NOT NULL CHECK (travellers BETWEEN 1 AND 20),
   daily_budget integer NOT NULL CHECK (daily_budget BETWEEN 1 AND 1000000),

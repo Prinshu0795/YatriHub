@@ -36,6 +36,22 @@ import {
 } from "./lib";
 import { useTravel, Modal } from "./state";
 import { Empty, Missing } from "./Explore";
+import { fare, total, modes, journeyUrl, type Point } from "./journey";
+
+export function routeGuide(to: Point, stops: string[]): Guide {
+  return {
+    name: to.name,
+    state: to.state,
+    stops: [...new Set(stops)],
+    slug: "india",
+    category: "",
+    budget: 0,
+    season: "",
+    description: "",
+    food: "",
+    source: "",
+  };
+}
 
 export function Trips() {
   const { session, guides } = useTravel();
@@ -58,19 +74,27 @@ export function Trips() {
     <section className="wrap page">
       <div className="section-title">
         <h1>My trips</h1>
-        <Link className="accent" to="/destinations">
+        <Link className="accent" to="/">
           <Plus size={18} />
           New trip
         </Link>
       </div>
       <div className="grid gap-4">
         {session.trips.map((t) => {
-          const g = guides.find((g) => g.slug === t.destination)!;
+          const g = guides.find((g) => g.slug === t.destination);
           return (
             <Link key={t.id} className="trip-row" to={"/trips/" + t.id}>
-              <img alt="" src={photo(g.slug)} />
+              {g ? (
+                <img alt="" src={photo(g.slug)} />
+              ) : (
+                <Route className="mx-3 text-orange" />
+              )}
               <div>
-                <h3>{g.name}</h3>
+                <h3>
+                  {t.journey
+                    ? t.journey.from.name + " → " + t.journey.to.name
+                    : g?.name}
+                </h3>
                 <p>
                   {shortDate(offset(t.start, 0), true)} · {t.itinerary.length}{" "}
                   {t.itinerary.length === 1 ? "day" : "days"}
@@ -78,7 +102,7 @@ export function Trips() {
                 <p>
                   {t.travellers}{" "}
                   {t.travellers === 1 ? "traveller" : "travellers"} ·{" "}
-                  {money(t.travellers * t.itinerary.length * t.budget)}
+                  {money(total(t))}
                 </p>
               </div>
               <ArrowRight className="ml-auto" />
@@ -99,7 +123,9 @@ export function Planner() {
       <Empty title="Private trip" message="Sign in to view your plan." login />
     );
   const original = session.trips.find((t) => String(t.id) === id);
-  const guide = guides.find((g) => g.slug === (slug || original?.destination));
+  const guide = original?.journey
+    ? routeGuide(original.journey.to, original.itinerary.flat())
+    : guides.find((g) => g.slug === (slug || original?.destination));
   if (!guide || (!original && id)) return <Missing />;
   return (
     <Editor
@@ -110,7 +136,7 @@ export function Planner() {
   );
 }
 
-function Editor({ g, initial }: { g: Guide; initial: Trip }) {
+export function Editor({ g, initial }: { g: Guide; initial: Trip }) {
   const { account, busy, setSession, notify } = useTravel();
   const navigate = useNavigate();
   const [trip, setTrip] = useState(initial);
@@ -169,9 +195,22 @@ function Editor({ g, initial }: { g: Guide; initial: Trip }) {
   }
   return (
     <section className="wrap page">
-      <Link className="back" to={id ? "/trips" : "/destinations/" + g.slug}>
+      <Link
+        className="back"
+        to={
+          id
+            ? "/trips"
+            : initial.journey
+              ? journeyUrl(initial)
+              : "/destinations/" + g.slug
+        }
+      >
         <ArrowLeft size={17} />
-        {id ? "My trips" : g.name + " guide"}
+        {id
+          ? "My trips"
+          : initial.journey
+            ? "Trip overview"
+            : g.name + " guide"}
       </Link>
       <form
         onSubmit={(e) => {
@@ -202,11 +241,27 @@ function Editor({ g, initial }: { g: Guide; initial: Trip }) {
         </div>
         <div className="editor">
           <aside className="panel">
-            <img
-              alt=""
-              className="rounded-xl w-full h-36 object-cover mb-5"
-              src={photo(g.slug)}
-            />
+            {trip.journey ? (
+              <div className="mb-5">
+                <b>
+                  {trip.journey.from.name} → {trip.journey.to.name}
+                </b>
+                <p className="muted text-sm my-2">
+                  {modes[trip.journey.mode]} ·{" "}
+                  {trip.journey.round ? "Return" : "One way"} ·{" "}
+                  {money(fare(trip))}
+                </p>
+                <Link className="accent" to={journeyUrl(initial)}>
+                  View route and costs
+                </Link>
+              </div>
+            ) : (
+              <img
+                alt=""
+                className="rounded-xl w-full h-36 object-cover mb-5"
+                src={photo(g.slug)}
+              />
+            )}
             <label>
               <span className="line">
                 <CalendarDays />
@@ -252,14 +307,15 @@ function Editor({ g, initial }: { g: Guide; initial: Trip }) {
             <hr className="border-stone-200 my-4" />
             <div className="flex items-center justify-between">
               Total budget{" "}
-              <strong className="text-xl">
-                {money(travellers * itinerary.length * budget)}
-              </strong>
+              <strong className="text-xl">{money(total(trip))}</strong>
             </div>
             <p className="muted text-sm mt-2">
               Your estimate for {itinerary.length}{" "}
               {itinerary.length === 1 ? "day" : "days"} including stays, meals
-              and local travel. Excludes travel to {g.name}.
+              and local travel.{" "}
+              {trip.journey
+                ? "Includes the journey estimate shown above."
+                : "Excludes travel to " + g.name + "."}
             </p>
             {id && (
               <button

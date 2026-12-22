@@ -24,7 +24,9 @@ CREATE TABLE IF NOT EXISTS favourites (
 CREATE TABLE IF NOT EXISTS trips (
   id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
   user_id BIGINT UNSIGNED NOT NULL,
-  destination VARCHAR(40) NOT NULL,
+  destination VARCHAR(40) NULL,
+  journey JSON NULL,
+  CONSTRAINT trip_has_destination CHECK (destination IS NOT NULL OR journey IS NOT NULL),
   start_date DATE NOT NULL,
   travellers TINYINT UNSIGNED NOT NULL,
   daily_budget INT UNSIGNED NOT NULL,

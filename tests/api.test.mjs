@@ -116,6 +116,49 @@ test("catalogue, sessions, CSRF, ownership and complete trip lifecycle", async (
     (await alice("trips/" + id, "DELETE", { revision: 2 })).trips,
     [],
   );
+  const journey = {
+    from: {
+      id: "de-g1273294",
+      name: "Delhi",
+      state: "Delhi",
+      lat: 28.65,
+      lon: 77.23,
+    },
+    to: {
+      id: "ja-g1269515",
+      name: "Jaipur",
+      state: "Rajasthan",
+      lat: 26.92,
+      lon: 75.79,
+    },
+    mode: "bus",
+    style: "budget",
+    round: true,
+  };
+  const route = { ...plan, destination: "india", journey };
+  for (const bad of [
+    { mode: "other" },
+    { to: journey.from },
+    { style: "invalid" },
+    { round: 1 },
+    { from: { ...journey.from, lat: 200 } },
+  ]) {
+    await alice(
+      "trips",
+      "POST",
+      { ...route, journey: { ...journey, ...bad } },
+      422,
+    );
+  }
+  const added = await alice("trips", "POST", route, 201);
+  assert.deepEqual((await alice("session")).trips[0].journey, journey);
+  await alice("trips/" + added.id, "PUT", {
+    ...route,
+    revision: 1,
+    journey: { ...journey, round: false },
+  });
+  assert.equal((await alice("session")).trips[0].journey.round, false);
+  assert.deepEqual((await bob("session")).trips, []);
   await alice("account", "DELETE", { password: "wrong" }, 422);
   await alice("account", "DELETE", credentials);
   assert.equal((await alice("session")).user, null);

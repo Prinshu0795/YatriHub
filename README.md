@@ -4,15 +4,19 @@ An India travel planner built with React, TypeScript, Tailwind CSS, PHP and MySQ
 
 ## What works
 
+- Enter a source and destination across India. Dates and group size are optional. The initial estimate assumes three days and two travellers with return travel. See [data sources and refresh instructions](data/README.md).
+- Compare estimated travel times and costs, nearby stations, attractions, local advisories where available and general scam precautions. Selected transport, comfort level and return preferences carry into a saved route.
 - Browse ten illustrated guides by city, region, interest or attraction. Each guide includes nine suggested stops, a local food idea and an official tourism link.
 - Choose dates and group size, edit stops, rearrange the daily route, add days, keep notes and print the itinerary. The planner starts with up to three days of suggestions. Extra days are left open for custom stops.
-- Set an allowance in rupees per person per day. The total is the allowance multiplied by days and travellers. Budgets and seasons are planning suggestions. Confirm actual prices, access and opening times with providers.
+- Set a daily allowance in rupees per person. Route totals add the estimated journey fare to the daily allowance multiplied by days and travellers. The editor uses rounded midpoints. Confirm actual prices, access and opening times with providers.
 - Use Google Maps links for directions, accommodation, food, parking and public toilets. Following a link sends the selected search or stops to Google.
 - Register, sign in, save destinations, manage private trips, sign out and permanently delete an account. Revision checks protect trips against stale edits.
 
 The imagery is AI-generated illustration. This project does not process bookings, take payments, dispatch emergency services, or provide live fares, crowd data or weather. There is no external AI service or mail-based password recovery.
 
 ## Run locally
+
+When upgrading an existing installation, apply [the MySQL migration](data/mysql-journeys.sql) or [the PostgreSQL migration](data/postgres-journeys.sql) to the application database once before deploying PHP. New installations include these columns.
 
 Use Node 24 LTS or a compatible recent release, npm, PHP 8.4+ with PDO MySQL and mbstring, and MySQL 8.4. Run commands from the repository root. If using XAMPP on Windows, use its php.exe and a separate MySQL 8.4 server. The SQL uses MySQL syntax.
 

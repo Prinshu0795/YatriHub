@@ -1,6 +1,8 @@
 import {
   CalendarDays,
   MapPin,
+  CircleDot,
+  ArrowLeftRight,
   Users,
   Minus,
   Plus,
@@ -11,18 +13,61 @@ import {
 import { useState, useEffect, useRef } from "react";
 import { DayPicker, type DateRange } from "react-day-picker";
 import { useNavigate } from "react-router-dom";
-import { localDate, matches, shortDate, type Guide } from "./lib";
-import { useTravel } from "./state";
+import { localDate, shortDate } from "./lib";
+import { search, region, type Place } from "./atlas";
+type Field = "from" | "to";
+type Selection = { text: string; place?: Place };
+const labels = { from: "Source", to: "Destination" };
 
 export default function SearchBar() {
-  const { guides } = useTravel();
   const [open, setOpen] = useState("");
-  const [where, setWhere] = useState("");
+  const [fields, setFields] = useState<Record<Field, Selection>>({
+    from: { text: "" },
+    to: { text: "" },
+  });
+  const [results, setResults] = useState<Place[]>([]);
+  const [status, setStatus] = useState("");
+  const [error, setError] = useState("");
+  const [active, setActive] = useState(-1);
+  const [pending, setPending] = useState(false);
+  const request = useRef(0);
+  const query = open === "from" || open === "to" ? fields[open].text : "";
+  useEffect(() => {
+    let current = true;
+    setResults([]);
+    setActive(-1);
+    if (open !== "from" && open !== "to") return;
+    setStatus("Finding places…");
+    const timer = setTimeout(
+      () =>
+        search(query)
+          .then((list) => {
+            if (!current) return;
+            setResults(list);
+            setStatus(
+              list.length
+                ? ""
+                : "No match. Try a nearby town or a different spelling.",
+            );
+          })
+          .catch(() => {
+            if (current)
+              setStatus(
+                "Couldn’t load places. Check your connection and try again.",
+              );
+          }),
+      80,
+    );
+    return () => {
+      current = false;
+      clearTimeout(timer);
+    };
+  }, [query, open]);
   const [range, setRange] = useState<DateRange>();
   const [people, setPeople] = useState(2);
   const root = useRef<HTMLFormElement>(null);
   const navigate = useNavigate();
-  const results = guides.filter((g) => matches(g, where));
+
   useEffect(() => {
     if (open)
       root.current
@@ -40,9 +85,114 @@ export default function SearchBar() {
       document.removeEventListener("focusin", outside);
     };
   }, []);
-  function pick(g: Guide) {
-    setWhere(g.name);
-    setOpen("");
+  function change(k: Field, text: string, place?: Place) {
+    request.current++;
+    setPending(false);
+    setError("");
+    setFields((prev) => ({ ...prev, [k]: { text, place } }));
+    setOpen(place ? "" : k);
+  }
+  function focus(k: Field) {
+    root.current?.querySelector<HTMLInputElement>("[name=" + k + "]")?.focus();
+    setOpen(k);
+  }
+  function location(k: Field) {
+    const visible = open === k;
+    const value = fields[k].text;
+    return (
+      <div className={"segment where " + k}>
+        {k === "from" ? <CircleDot /> : <MapPin />}
+        <label>
+          {k === "from" ? "From" : "To"}
+          <input
+            name={k}
+            aria-label={labels[k]}
+            value={value}
+            placeholder={k === "from" ? "Starting city" : "Destination"}
+            autoComplete="off"
+            maxLength={120}
+            role="combobox"
+            aria-expanded={visible}
+            aria-controls={visible ? "places" : undefined}
+            aria-autocomplete="list"
+            aria-activedescendant={
+              visible && active >= 0 ? "option-" + active : undefined
+            }
+            onClick={() => setOpen(k)}
+            onFocus={(e) => {
+              e.target.select();
+              setOpen(k);
+            }}
+            onChange={(e) => change(k, e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+                e.preventDefault();
+                setOpen(k);
+                if (!results.length) return;
+                const i =
+                  e.key === "ArrowDown"
+                    ? (active + 1) % results.length
+                    : active < 1
+                      ? results.length - 1
+                      : active - 1;
+                setActive(i);
+                document
+                  .getElementById("option-" + i)
+                  ?.scrollIntoView({ block: "nearest" });
+              } else if (e.key === "Enter" && visible && results[active]) {
+                e.preventDefault();
+                change(k, results[active].name, results[active]);
+              }
+            }}
+          />
+        </label>
+        {value && (
+          <button
+            type="button"
+            aria-label={"Clear " + labels[k].toLowerCase()}
+            onClick={() => {
+              change(k, "");
+              focus(k);
+            }}
+          >
+            <X size={15} />
+          </button>
+        )}
+        {visible && (
+          <div className="popover choices">
+            <strong>
+              {error ||
+                status ||
+                (value ? "Matching places" : "Popular places")}
+            </strong>
+            <div
+              id="places"
+              role="listbox"
+              aria-label={labels[k] + " suggestions"}
+            >
+              {results.map((p, i) => (
+                <button
+                  type="button"
+                  key={p.id}
+                  id={"option-" + i}
+                  role="option"
+                  aria-selected={active === i}
+                  onClick={() => change(k, p.name, p)}
+                >
+                  <MapPin size={17} />
+                  <span>
+                    {p.match ? p.name + " · " + p.match : p.name}
+                    <small>
+                      {p.kind} · {region(p)}
+                    </small>
+                  </span>
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+      </div>
+    );
   }
   const dates = range?.from
     ? shortDate(range.from) +
@@ -55,18 +205,50 @@ export default function SearchBar() {
       onKeyDown={(e) => {
         if (e.key === "Escape") setOpen("");
       }}
-      onSubmit={(e) => {
+      onSubmit={async (e) => {
         e.preventDefault();
-        const g =
-          results.find(
-            (g) => g.name.toLowerCase() === where.trim().toLowerCase(),
-          ) || (results.length === 1 ? results[0] : undefined);
-        if (!where.trim() || !g) {
-          setOpen("where");
-          root.current?.querySelector("input")?.focus();
-          return;
+        const id = ++request.current;
+        setPending(true);
+        setError("");
+        const chosen: Place[] = [];
+        for (const k of ["from", "to"] as const) {
+          const field = fields[k];
+          let p = field.place;
+          if (!p && field.text.trim()) {
+            try {
+              const [first, next] = await search(field.text);
+              if (id !== request.current) return;
+              if (
+                first &&
+                first.exact &&
+                (!next?.exact ||
+                  (first.score >= 50 && first.score - next.score > 8))
+              )
+                p = first;
+            } catch {
+              setPending(false);
+              focus(k);
+              setError("Couldn’t load places. Try again.");
+              return;
+            }
+          }
+          if (!p || p.id === chosen[0]?.id) {
+            setPending(false);
+            focus(k);
+            setError(
+              p
+                ? "Choose a different destination."
+                : "Choose a " + labels[k].toLowerCase() + " from the list.",
+            );
+            return;
+          }
+          chosen.push(p);
         }
-        const params = new URLSearchParams({ people: String(people) });
+        const params = new URLSearchParams({
+          from: chosen[0].id,
+          to: chosen[1].id,
+          people: String(people),
+        });
         if (range?.from) {
           params.set("start", localDate(range.from));
           params.set(
@@ -80,58 +262,25 @@ export default function SearchBar() {
             ),
           );
         }
-        navigate("/plan/" + g.slug + "?" + params);
+        navigate("/journey?" + params);
       }}
     >
-      <div className="segment where">
-        <MapPin />
-        <label>
-          Destination
-          <input
-            value={where}
-            aria-label="Destination"
-            placeholder="Where to?"
-            autoComplete="off"
-            onClick={() => setOpen("where")}
-            onFocus={() => setOpen("where")}
-            onChange={(e) => {
-              setWhere(e.target.value);
-              setOpen("where");
-            }}
-          />
-        </label>
-        {where && (
-          <button
-            type="button"
-            aria-label="Clear destination"
-            onClick={() => {
-              setWhere("");
-              root.current?.querySelector("input")?.focus();
-            }}
-          >
-            <X size={16} />
-          </button>
-        )}
-        {open === "where" && (
-          <div className="popover choices">
-            <strong>
-              {where ? "Matching destinations" : "Popular destinations"}
-            </strong>
-            {!results.length && (
-              <p className="muted p-3">
-                No match. Try a city, state or attraction.
-              </p>
-            )}
-            {results.map((g) => (
-              <button type="button" key={g.slug} onClick={() => pick(g)}>
-                <MapPin size={18} />
-                {g.name}
-                <small>{g.state}</small>
-              </button>
-            ))}
-          </div>
-        )}
-      </div>
+      {location("from")}
+      <button
+        type="button"
+        aria-label="Swap places"
+        className="swap"
+        onClick={() => {
+          request.current++;
+          setPending(false);
+          setFields({ from: fields.to, to: fields.from });
+          setOpen("");
+          setError("");
+        }}
+      >
+        <ArrowLeftRight size={16} />
+      </button>
+      {location("to")}
       <div className="segment when">
         <button
           type="button"
@@ -140,7 +289,7 @@ export default function SearchBar() {
         >
           <CalendarDays />
           <span>
-            Travel dates<small>{dates}</small>
+            Dates<small>{dates}</small>
           </span>
         </button>
         {open === "when" && (
@@ -210,9 +359,9 @@ export default function SearchBar() {
           </div>
         )}
       </div>
-      <button className="primary">
+      <button className="primary" disabled={pending}>
         <Search size={20} />
-        Plan trip
+        {pending ? "Finding…" : "Plan trip"}
       </button>
     </form>
   );

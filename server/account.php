@@ -9,9 +9,15 @@ function sessionData(): array
     $saved = $user ? query('SELECT destination FROM favourites WHERE user_id=? ORDER BY created_at DESC',
         [$id])->fetchAll(PDO::FETCH_COLUMN) : [];
     $trips = $user ? query('SELECT id, destination, start_date AS start, travellers, daily_budget AS budget,
-        itinerary, notes, revision FROM trips WHERE user_id=? ORDER BY start_date DESC, id DESC', [$id])->fetchAll() : [];
+        itinerary, notes, revision, journey FROM trips WHERE user_id=? ORDER BY start_date DESC, id DESC', [$id])->fetchAll() : [];
     foreach ($trips as &$trip) {
         $trip['itinerary'] = json_decode($trip['itinerary'], true, 16, JSON_THROW_ON_ERROR);
+        if ($trip['journey'] === null) {
+            unset($trip['journey']);
+        } else {
+            $trip['journey'] = json_decode($trip['journey'], true, 8, JSON_THROW_ON_ERROR);
+            $trip['destination'] = 'india';
+        }
     }
     return ['token' => $_SESSION['token'], 'user' => $user ?: null, 'saved' => $saved, 'trips' => $trips];
 }

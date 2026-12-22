@@ -106,9 +106,7 @@ export function Home() {
             <br />
             <em>your way.</em>
           </h1>
-          <p>
-            Find places to visit, plan your itinerary, and travel with ease.
-          </p>
+          <p>Compare travel costs, discover sights and spot common scams.</p>
           <SearchBar />
           <div className="slider">
             <div className="dots">
@@ -233,6 +231,14 @@ export function Browse({ saved = false }: { saved?: boolean }) {
   return (
     <section className="wrap page">
       <h1>{saved ? "Saved places" : "Explore destinations"}</h1>
+      {!saved && (
+        <p className="muted mt-4">
+          Browse our illustrated guides or{" "}
+          <Link className="accent" to="/">
+            plan a route anywhere in India <ArrowRight size={16} />
+          </Link>
+        </p>
+      )}
       <div className="filter">
         <Search size={20} />
         <input

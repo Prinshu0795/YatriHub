@@ -24,6 +24,7 @@ import "./style.css";
 import { Provider, useTravel } from "./state";
 import { Home, Browse, Details, Missing } from "./Explore";
 import { Planner, Trips } from "./Trips";
+import JourneyPage from "./JourneyPage";
 
 function Header() {
   const { account, session } = useTravel();
@@ -81,6 +82,7 @@ function App() {
       <main>
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/journey" element={<JourneyPage />} />
           <Route path="/destinations" element={<Browse />} />
           <Route path="/saved" element={<Browse saved />} />
           <Route path="/destinations/:slug" element={<Details />} />
@@ -98,6 +100,24 @@ function App() {
               Yatri<b>Hub</b>
             </span>
           </Link>
+          <span className="text-xs">
+            Place data adapted from{" "}
+            <a className="underline" href="https://www.geonames.org/">
+              GeoNames
+            </a>{" "}
+            (
+            <a
+              className="underline"
+              href="https://creativecommons.org/licenses/by/4.0/"
+            >
+              CC BY 4.0
+            </a>
+            ) and{" "}
+            <a className="underline" href="https://www.wikidata.org/">
+              Wikidata
+            </a>{" "}
+            (CC0)
+          </span>
           <span>© {new Date().getFullYear()} YatriHub</span>
         </div>
       </footer>
