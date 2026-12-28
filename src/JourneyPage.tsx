@@ -35,7 +35,8 @@ import {
 import { resolvePlace, around, region, type Place } from "./atlas";
 import { Editor, routeGuide } from "./Trips";
 import { useTravel } from "./state";
-import "./journey.css";
+import { advice, fraudUrl } from "./safetyData";
+import { TripSafety } from "./SafetyContext";
 const icons = {
   train: TrainFront,
   bus: Bus,
@@ -62,41 +63,8 @@ function Out({ url, children }: { url: string; children: React.ReactNode }) {
   );
 }
 function Advice({ to, stop }: { to: Place; stop?: string }) {
-  const india = "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2122832";
-  const advisory =
-    to.state === "Goa"
-      ? [
-          "Goa Tourism",
-          "https://goatourism.gov.in/wp-content/uploads/2019/09/Advice-Instructions-to-Tourists.pdf",
-          "Check a guide’s ID before paying. Ask a tourist assistance booth to verify an unfamiliar operator.",
-        ]
-      : to.state === "Rajasthan"
-        ? [
-            "Rajasthan Police",
-            "https://police.rajasthan.gov.in/old/Tipstourist.aspx",
-            "Decline free rides to shops and unsolicited hotel diversions. Confirm sightseeing rates and the route before boarding.",
-          ]
-        : /tirupati|tirumala|venkateswara/i.test(to.name)
-          ? [
-              "TTD advisory",
-              "https://newsonair.gov.in/ttd-urges-devotees-to-book-srivari-darshan-only-through-official-website/",
-              "Use the temple board’s official portal for darshan. Avoid agents offering guaranteed slots or lookalike sites asking for payment.",
-            ]
-          : /kedarnath|badrinath|gangotri|yamunotri|haridwar|rishikesh/i.test(
-                to.name,
-              )
-            ? [
-                "I4C advisory",
-                india,
-                "Fake Char Dham helicopter and pilgrimage booking pages can collect payments without issuing tickets. Start from the official pilgrimage portal.",
-              ]
-            : to.name === "Alappuzha"
-              ? [
-                  "Kerala Tourism",
-                  "https://www.keralatourism.org/houseboat/",
-                  "Use the district tourism council’s prepaid houseboat counter to check the quoted rate. Confirm the boat, route and meals before paying.",
-                ]
-              : null;
+  const advisory = advice(to);
+  const india = fraudUrl;
   return (
     <section id="safety" className="panel precautions">
       <h2>
@@ -301,6 +269,7 @@ function Overview({
           estimate.
         </p>
       )}
+      <TripSafety trip={trip} />
       <div className="route-grid">
         <div className="route-body">
           <section className="panel" id="transport">

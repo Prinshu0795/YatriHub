@@ -36,6 +36,8 @@ import {
 } from "./lib";
 import { useTravel, Modal } from "./state";
 import { Empty, Missing } from "./Explore";
+import { TripSafety } from "./SafetyContext";
+import { clearTrip, readPack, writePack } from "./offline";
 import { fare, total, modes, journeyUrl, type Point } from "./journey";
 
 export function routeGuide(to: Point, stops: string[]): Guide {
@@ -174,18 +176,39 @@ export function Editor({ g, initial }: { g: Guide; initial: Trip }) {
         id ? "PUT" : "POST",
         trip,
       );
-      setSession(await api<Session>("session"));
+      const session = await api<Session>("session");
+      const pack = readPack();
+      const stored = session.trips.find((t) => t.id === result.id);
+      const sameDraft =
+        !id &&
+        pack &&
+        !pack.trip.id &&
+        pack.trip.start === initial.start &&
+        pack.trip.destination === initial.destination &&
+        pack.trip.journey?.from.id === initial.journey?.from.id &&
+        pack.trip.journey?.to.id === initial.journey?.to.id;
+      const stale =
+        pack &&
+        stored &&
+        (pack.trip.id === result.id || sameDraft) &&
+        !writePack({ ...pack, trip: stored, updated: Date.now() });
+      setSession(session);
       navigate("/trips/" + result.id, {
         replace: true,
         state: { finished: true },
       });
-      notify("Trip saved");
+      notify(
+        stale
+          ? "Online trip saved. Please update the offline kit."
+          : "Trip saved",
+      );
     });
   }
   function remove() {
     if (confirm === "trip") {
       account(async () => {
         const data = await api<Session>("trips/" + id, "DELETE", { revision });
+        clearTrip(id);
         navigate("/trips", { replace: true, state: { finished: true } });
         setSession(data);
         notify("Trip deleted");
@@ -239,6 +262,7 @@ export function Editor({ g, initial }: { g: Guide; initial: Trip }) {
             </button>
           </div>
         </div>
+        <TripSafety trip={trip} compact />
         <div className="editor">
           <aside className="panel">
             {trip.journey ? (

@@ -12,9 +12,19 @@ An India travel planner built with React, TypeScript, Tailwind CSS, PHP and MySQ
 - Use Google Maps links for directions, accommodation, food, parking and public toilets. Following a link sends the selected search or stops to Google.
 - Register, sign in, save destinations, manage private trips, sign out and permanently delete an account. Revision checks protect trips against stale edits.
 
-The imagery is AI-generated illustration. This project does not process bookings, take payments, dispatch emergency services, or provide live fares, crowd data or weather. There is no external AI service or mail-based password recovery.
+The imagery is AI-generated illustration. This project does not process bookings, take payments, dispatch emergency services, or provide live fares or weather. There is no mail-based password recovery.
+
+## Safety and offline use
+
+- On HTTPS or localhost, build the site and open it once while online. Choose **Keep offline** in a trip. One device-local snapshot includes the plan, private notes and the latest available community reports. Opening the app offline shows this kit, helplines and bundled advisories. Account responses, external map tiles and third-party links are excluded from the service worker cache. A browser can evict stored data. Use a private device, check the kit before leaving and remove it after use. Sign-out clears the kit.
+- **Safety** offers an interactive OpenStreetMap, emergency calls, directories and operator links. Official desks are approximate points from agency listings. Verify hours. Calls require phone service. Radar is opt-in for an open browser tab. Exact fixes remain in memory for local distance checks. Radar requests nearby reports using a centre rounded to 0.1 degrees. External map searches send the chosen search location to Google Maps when opened. Public pins use coordinates chosen by the reporter.
+- Each signed-in account can post up to five reports a day and vote once per report by another user. A confirmation adds one point, a dispute removes two, and the score drops every 14 days. Two confirmations and a score of at least two enable community alerts. Strongly disputed reports and unconfirmed reports older than 14 days are filtered. The feed expires entries at 60 days. The vote score cannot establish authenticity. No crime-rate ranking is inferred from the map.
+- Compare like-for-like payments within a selected place over 90 days. The checker uses one payment per account and item, requires three contributors, trims both tails by 20% at five or more samples, and flags quotes more than 25% above the resulting mean. These thresholds are product choices. Report and price expiry filters visibility. Account deletion cascades to contributions.
+- **Ask Yatri** uses local travel data and a small offline topic matcher. Open-ended replies use the [browser Prompt API](https://developer.chrome.com/docs/ai/prompt-api) where available. The optional alternative uses [wllama](https://github.com/ngxson/wllama) and [SmolLM2 360M Instruct Q4_K_M](https://huggingface.co/bartowski/SmolLM2-360M-Instruct-GGUF) under Apache 2.0. It fetches roughly 281 MB after user opt-in, checks the model digest and stores weights locally when space permits. Remove the model inside the assistant. Neither option requires a paid API key. Generated answers can be wrong. Emergency contacts and safety prompts use curated information. Read-aloud uses the device’s speech service.
 
 ## Run locally
+
+For the safety features, run `php server/setup.php` on MySQL. For PostgreSQL, apply [the safety migration](supabase/migrations/20261228180911_traveller_safety.sql) once after the base schema, including for new installations. Run `python tests/safety.py` on a built site to check simulated geolocation, prices, emergency links, assistant tools and offline reloads. The Vite development server does not install the service worker.
 
 When upgrading an existing installation, apply [the MySQL migration](data/mysql-journeys.sql) or [the PostgreSQL migration](data/postgres-journeys.sql) to the application database once before deploying PHP. New installations include these columns.
 

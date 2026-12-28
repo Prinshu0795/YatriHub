@@ -164,3 +164,81 @@ test("catalogue, sessions, CSRF, ownership and complete trip lifecycle", async (
   assert.equal((await alice("session")).user, null);
   await alice("login", "POST", credentials, 401);
 });
+
+test("scam reports, voting rights, location filtering, price privacy and account deletion", async (t) => {
+  const users = [];
+  const point = { lat: 26.924, lon: 75.8267 };
+  const feed = "reports?lat=26.924&lon=75.8267";
+  const area = "te-y" + Date.now();
+  const quote = { area, item: "magnet", amount: 100 };
+  const info = {
+    ...point,
+    category: "ticket",
+    detail:
+      "Test duplicate ticket counter " +
+      randomUUID().replaceAll(/[0-9-]/g, "x"),
+  };
+  const guest = client();
+  await guest("session");
+  await guest("reports", "POST", info, 401);
+  await guest("prices", "PUT", quote, 401);
+  await guest("reports?lat=0&lon=0", "GET", {}, 422);
+  t.after(async () => {
+    for (const [user, credentials] of users)
+      if ((await user("session")).user)
+        await user("account", "DELETE", credentials);
+  });
+  for (let index = 0; index < 3; index++) {
+    const user = client(),
+      credentials = {
+        name: "Safety test",
+        email: randomUUID() + "@example.com",
+        password: randomUUID(),
+      };
+    await user("session");
+    await user("register", "POST", credentials, 201);
+    users.push([user, credentials]);
+    const result = await user("prices", "PUT", {
+      ...quote,
+      amount: 100 + index * 20,
+    });
+    assert.equal(result.magnet.count, index + 1);
+    assert.equal(result.magnet.average, index < 2 ? null : 120);
+  }
+  const [[author], [other], [third]] = users;
+  await author("prices", "PUT", { ...quote, amount: -5 }, 422);
+  assert.equal(
+    (await author("prices", "PUT", { ...quote, amount: 160 })).magnet.average,
+    140,
+  );
+  await author(
+    "reports",
+    "POST",
+    { ...info, detail: "Please call 9999999999 for tickets" },
+    422,
+  );
+  const { id } = await author("reports", "POST", info, 201);
+  const url = "reports/" + id;
+  const read = async (user) => (await user(feed)).find((r) => r.id === id);
+  assert.equal((await read(author)).mine, true);
+  assert.equal((await read(guest)).trusted, false);
+  assert.equal(
+    (await guest("reports?lat=12&lon=76")).some((r) => r.id === id),
+    false,
+  );
+  await author(url, "PUT", { vote: 1 }, 403);
+  await other(url, "DELETE", {}, 404);
+  await other(url, "PUT", { vote: 1 });
+  await other(url, "PUT", { vote: 1 });
+  assert.equal((await read(guest)).confirms, 1);
+  await third(url, "PUT", { vote: 1 });
+  assert.equal((await read(guest)).trusted, true);
+  await third(url, "PUT", { vote: 0 });
+  assert.equal((await read(guest)).trusted, false);
+  await third(url, "PUT", { vote: -1 });
+  await other(url, "PUT", { vote: -1 });
+  assert.equal(await read(guest), undefined);
+  await author(url, "DELETE");
+  await author("account", "DELETE", users[0][1]);
+  assert.equal((await guest("prices?area=" + area)).magnet.average, null);
+});

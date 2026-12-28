@@ -3,6 +3,7 @@ dist/
 public/atlas/
 .vercel/
 .local/
+supabase/.temp/
 .env
 .env.*
 !.env.example

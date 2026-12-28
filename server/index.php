@@ -9,6 +9,7 @@ require __DIR__ . '/database.php';
 require __DIR__ . '/http.php';
 require __DIR__ . '/account.php';
 require __DIR__ . '/trips.php';
+require __DIR__ . '/safety.php';
 
 set_exception_handler(function (Throwable $e) {
     error_log(sprintf('%s (%s) in %s:%d', get_class($e), $e->getCode(), basename($e->getFile()), $e->getLine()));
@@ -26,7 +27,10 @@ if ($method === 'GET' && $path === '/api/guides') {
     respond(array_map(fn($guide) => json_decode($guide, true, 32, JSON_THROW_ON_ERROR), $guides));
 }
 
+if ($method === 'GET' && $path === '/api/prices') prices(priceArea($_GET));
+if ($method === 'GET' && $path === '/api/reports' && !isset($_COOKIE[config('APP_ENV')==='local'?'yatri':'__Host-yatri'])) safetyFeed(0);
 startSession();
+if ($method === 'GET' && $path === '/api/reports') safetyFeed((int)($_SESSION['uid'] ?? 0));
 if ($method === 'GET' && $path === '/api/session') respond(sessionData());
 $data = $method === 'GET' ? [] : body();
 if ($method === 'POST' && in_array($path, ['/api/login', '/api/register'], true)) {
@@ -37,6 +41,7 @@ if (!$uid || !query('SELECT 1 FROM users WHERE id=?', [$uid])->fetchColumn()) {
     fail('Please sign in again.', 401);
 }
 if ($method === 'POST' && $path === '/api/logout') leaveAccount($uid);
+if ($path === '/api/prices' || str_starts_with($path, '/api/reports')) safetyWrite($path, $method, $data, (int)$uid);
 if ($method === 'DELETE' && $path === '/api/account') leaveAccount($uid, $data);
 if (preg_match('#^/api/saved/([a-z-]+)$#D', $path, $match)) {
     $slug = destination($match[1]);

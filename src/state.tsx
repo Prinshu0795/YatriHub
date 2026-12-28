@@ -10,6 +10,7 @@ import { useLocation, useNavigate } from "react-router-dom";
 import { X } from "lucide-react";
 import { api, type Guide, type Session } from "./lib";
 import catalog from "../server/guides.json";
+import { clearTrip, isConnected } from "./offline";
 
 type Action = () => Promise<void>;
 type Store = {
@@ -95,8 +96,16 @@ export function Provider({ children }: { children: ReactNode }) {
       .then(setSession)
       .catch((e) => setError(e.message));
   };
-  useEffect(load, []);
-  if (!session && (pathname.startsWith("/trips") || pathname === "/saved"))
+  useEffect(() => {
+    if (isConnected()) load();
+    window.addEventListener("online", load);
+    return () => window.removeEventListener("online", load);
+  }, []);
+  if (
+    !session &&
+    isConnected() &&
+    (pathname.startsWith("/trips") || pathname === "/saved")
+  )
     return (
       <main className="empty" role="status">
         <img src="/mark.svg" width="44" alt="YatriHub" />
@@ -150,6 +159,8 @@ export function Provider({ children }: { children: ReactNode }) {
         ? await api<Session>("account", "DELETE", { password })
         : await api<Session>("logout", "POST"),
     );
+    clearTrip();
+    window.dispatchEvent(new Event("yatri-signout"));
     setMode(undefined);
     navigate("/", { state: { finished: true } });
     notify(password !== undefined ? "Account deleted" : "Signed out");

@@ -45,3 +45,36 @@ CREATE TABLE IF NOT EXISTS auth_attempts (
   expires_at DATETIME NOT NULL,
   INDEX(expires_at)
 ) ENGINE=InnoDB;
+
+CREATE TABLE IF NOT EXISTS safety_reports (
+  id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  user_id BIGINT UNSIGNED NOT NULL,
+  lat DECIMAL(7,4) NOT NULL,
+  lon DECIMAL(7,4) NOT NULL,
+  category VARCHAR(24) NOT NULL,
+  detail VARCHAR(360) NOT NULL,
+  posted BIGINT NOT NULL,
+  INDEX(lat,lon,posted),
+  INDEX(user_id,posted),
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS safety_votes (
+  report_id BIGINT UNSIGNED NOT NULL,
+  user_id BIGINT UNSIGNED NOT NULL,
+  vote SMALLINT NOT NULL CHECK (vote IN (-1,1)),
+  PRIMARY KEY (report_id, user_id),
+  FOREIGN KEY (report_id) REFERENCES safety_reports(id) ON DELETE CASCADE,
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+) ENGINE=InnoDB;
+
+CREATE TABLE IF NOT EXISTS paid_prices (
+  user_id BIGINT UNSIGNED NOT NULL,
+  area VARCHAR(32) NOT NULL,
+  item VARCHAR(24) NOT NULL,
+  amount DECIMAL(10,2) NOT NULL CHECK (amount > 0),
+  posted BIGINT NOT NULL,
+  INDEX(user_id,posted),
+  PRIMARY KEY (area, item, user_id),
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+) ENGINE=InnoDB;
